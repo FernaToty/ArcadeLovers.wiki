@@ -17,16 +17,16 @@ The game consists in shooting th most enemy airships possible without being shot
 
 _Fernando Almendro Martí_:
  * Team leader
- * [FernaToty](http://github.com/FernaToty)
+ * GitHub: [FernaToty](http://github.com/FernaToty)
 
 _Gerard Martínez Garcia_:
- * [Gerard Martínez](https://github.com/GerardMartinez02)
+ * GitHub: [GerardMartinez02](https://github.com/GerardMartinez02)
 
 _Damià Fillat Fernández_:
- * [Damià Fillat](https://github.com/Damii8zz)
+ * GitHub: [Damii8zz](https://github.com/Damii8zz)
 
 _Miguel Tamaño Garon_:
- * [MiGoN](https://github.com/migon25)
+ * GitHub: [MiGoN](https://github.com/migon25)
 
 ## Section Index
 
