@@ -15,4 +15,4 @@ The game consists in shooting th most enemy airships possible without being shot
 
 _Fernando Almendro Martí_:
  * Team leader
- * [GitHub](http://github.com/FernaToty)
+ * [FernaToty](http://github.com/FernaToty)
