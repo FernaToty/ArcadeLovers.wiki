@@ -10,3 +10,9 @@ _CAPCOM logo_
 1943 battle of Midway is a shoot'em up game developed in Japan by CapCom and lauched in 1987. This game is the follow up of the previous game which was 1942. The story of the game is mainly ispired from the battle between airships on the island of Midway in the Pacific Ocean in the middle of the Second World War.
 
 The game consists in shooting th most enemy airships possible without being shot down from a vertical scrolling point of view, it has many different levels, different class of enemies and different power-ups for shooting.
+
+## Team
+
+_Fernando Almendro Martí_:
+ * Team leader
+ * [GitHub](http://github.com/FernaToty)
