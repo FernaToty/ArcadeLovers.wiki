@@ -23,7 +23,7 @@ _Gerard Martínez Garcia_:
  * [Gerard Martínez](github)
 
 _Damià Fillat Fernández_:
- * [Damià Fillat](github)
+ * [Damià Fillat](https://github.com/Damii8zz)
 
 _Miguel Tamaño Garon_:
  * [MiGoN](https://github.com/migon25)
