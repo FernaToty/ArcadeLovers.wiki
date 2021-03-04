@@ -1,4 +1,4 @@
-* [Home](https://github.com/FernaToty/ArcadeLovers/wiki)
+* [Home](https://github.com/FernaToty/ArcadeLovers/wiki/ARCADE-LOVERS-Project-I:-1943-Battle-of-Midway)
 * [Game Analysis](https://github.com/FernaToty/ArcadeLovers/wiki/General-Analysis)
 * [Design](https://github.com/FernaToty/ArcadeLovers/wiki/Design)
 * [UI](https://github.com/FernaToty/ArcadeLovers/wiki/UI)
