@@ -1,5 +1,5 @@
 # ARCADE LOVERS Project I: 1943 Battle of Midway
-(team logo)
+(team logo image)
 
 _ARCADE LOVERS logo_
 
