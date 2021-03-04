@@ -20,7 +20,7 @@ _Fernando Almendro Martí_:
  * [FernaToty](http://github.com/FernaToty)
 
 _Gerard Martínez Garcia_:
- * [Gerard Martínez](github)
+ * [Gerard Martínez](https://github.com/GerardMartinez02)
 
 _Damià Fillat Fernández_:
  * [Damià Fillat](https://github.com/Damii8zz)
