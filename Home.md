@@ -1,4 +1,4 @@
-# CAPCOM: 1943 Battle of Midway
+# ARCADE LOVERS Project I: 1943 Battle of Midway
 ![Alt Text](http://www.sociallovers.org/wp-content/uploads/2019/11/capcom-logo.jpg)
 
 _CAPCOM logo_
