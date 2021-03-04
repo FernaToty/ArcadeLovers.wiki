@@ -28,7 +28,7 @@ _Damià Fillat Fernández_:
 _Miguel Tamaño Garon_:
  * [MiGoN](https://github.com/migon25)
 
-## Index
+## Section Index
 
 1. [Home](https://github.com/FernaToty/ArcadeLovers/wiki)
 2. [Game Analysis](https://github.com/FernaToty/ArcadeLovers/wiki/General-Analysis)
