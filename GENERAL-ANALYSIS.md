@@ -67,3 +67,11 @@ An important point to mention is that in Japan, ***Game Machine*** listed *1943:
 * **Arcade system**: *Capcom Commando Hardware*
 * **Modes**: *Single-player, 2 Player Co-op*
 
+## Section Index
+
+1. [Home](https://github.com/FernaToty/ArcadeLovers/wiki)
+2. [Game Analysis](https://github.com/FernaToty/ArcadeLovers/wiki/General-Analysis)
+3. [Design](https://github.com/FernaToty/ArcadeLovers/wiki/Design)
+4. [UI](https://github.com/FernaToty/ArcadeLovers/wiki/UI)
+5. [Audio](https://github.com/FernaToty/ArcadeLovers/wiki/Audio)
+6. [Art](https://github.com/FernaToty/ArcadeLovers/wiki/Art)
