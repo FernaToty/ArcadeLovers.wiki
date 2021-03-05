@@ -1,0 +1,1 @@
+>We don't own any of the information or images of this wiki. 1943: Battle of Midway and all of the content used for the wiki is property of CAPCOM. Every piece of content is used and can be used by anyone for non-commercial projects.
