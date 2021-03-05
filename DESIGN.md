@@ -9,6 +9,7 @@
   2.6 [Stage 6](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-6)
   2.7 [Stage 7](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-7)
   2.8 [Stage 8](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-8)
+
   2.9 [Stage 9](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-9)
   2.10 [Stage 10](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-10)
   2.11 [Stage 11](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-11)
