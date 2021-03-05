@@ -35,8 +35,9 @@ It consists of 45 levels witout a background story or plot given. The player con
 *CapCom logo*
 
 The Hardware used for this Arcade cabinet is the **[CAPCOM COMMANDO HARDWARE](https://es.wikipedia.org/wiki/Capcom_Commando_Hardware)**
-* CPU: Zlog Z80
-* GPU:
+* CPU: Zlog Z80 running at 6 MHz
+* Sound CPU: Z80 at 3 MHz
+* Sound chip: 2 x YM2203 at 1.5 MHz
 * Memory:
 * Screen resolution:
 * FPS:
