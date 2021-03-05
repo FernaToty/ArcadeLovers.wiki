@@ -108,7 +108,8 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 
-## Stage 6
+## Stage 6 Daihiryu
+Stage 6 is an all-aerial battle against a squadron of Japanese bombers (Daihiryu), but before reaching them, you'll have to battle smaller planes. There are also some modifiers that you can get during the battle. The Daihiryu are a total of 22 bigger planes, that will try to destroy you by shooting. When you destroy them all, the stage will be completed.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
