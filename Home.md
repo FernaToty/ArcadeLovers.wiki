@@ -2,7 +2,7 @@
 
 Specialized in Games Development 
 
-![Arcade Lovers Logo](https://user-images.githubusercontent.com/73245381/110153588-8ce81400-7de3-11eb-9ae6-18625a8e83c9.png)
+![Arcade Lovers Logo](https://user-images.githubusercontent.com/73245381/110156431-3d0b4c00-7de7-11eb-927a-4c323ad0876d.png)
 
 _ARCADE LOVERS logo_
 
@@ -14,6 +14,7 @@ _ARCADE LOVERS logo_
 
 The game consists in shooting the most enemy plains and airships possible without being shot down from a vertical scrolling point of view, it has many different levels, different class of enemies and different power-ups for shooting. It has 16 level devided into 5 stages with different bosses to defeat, it is a very common shoot'em up arcade game but it is aldo entertainingly good.
 
+![1943 ScreenShoot resized](https://user-images.githubusercontent.com/73245381/110155683-43e58f00-7de6-11eb-942e-0f99a475490e.png)
 ## Team
 
 (Team Photo)
