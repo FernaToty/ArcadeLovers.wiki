@@ -38,9 +38,10 @@ The Hardware used for this Arcade cabinet is the **[CAPCOM COMMANDO HARDWARE](ht
 * CPU: Zlog Z80 running at 6 MHz
 * Sound CPU: Z80 at 3 MHz
 * Sound chip: 2 x YM2203 at 1.5 MHz
-* Memory:
 * Screen resolution:
-* FPS:
+  * scan frequency: 60.0 Hz (vertical)
+  * resolution: 336 pixels (horizontal) 240 lines (vertical) 
+  * clock frequency: 7.16 MHz
 
 ![Alt text](https://bid.captainsauctionwarehouse.com/images/lot/2388/23882_0.jpg?1566002282)
 ![Alt text](https://bid.captainsauctionwarehouse.com/images/lot/2387/23877_0.jpg?1566002165)
