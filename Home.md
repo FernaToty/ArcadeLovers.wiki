@@ -18,7 +18,7 @@ The game consists in shooting the most enemy plains and airships possible withou
 
 ## Team
 
-(Team Photo)
+![Team Photo](https://user-images.githubusercontent.com/73245381/110168777-f5d98700-7df7-11eb-9462-cbb2fb20e9e3.png)
 
 _Fernando Almendro Martí(Team leader)_:
 
