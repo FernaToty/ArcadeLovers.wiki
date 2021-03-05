@@ -28,6 +28,8 @@ The game is set in the Pacific theater of World War II, off the coast of the Mid
 
 # Analysis of every level
 
+The goal is to attack the Japanese air fleet that bombed the American aircraft carrier. There are a total of 16 different stages to play with the final objective to destroy the Japanese battleship Yamato. 11 of these stages consist on an air-to-sea battle(with a huge battleship or an aircraft carrier as the stage boss), while 5 levels consist of an all-aerial battle against a squadron of Japanese bombers with a mother bomber at the end.
+
 ## Stage 1
 At the beginning of the game, the Super Ace is being bombed in a U.S. airship. As enemies bomb the airship, the player pilots the Super Ace as it takes flight to avoid crashing. With the Super Ace they can make use of the standard shotgun weapon to destroy the enemy plains and the three enemy ships that wait below, when the biggest enemy (Tone) is defeated stage 1 will be completed.
 
