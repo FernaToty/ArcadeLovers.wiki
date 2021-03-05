@@ -108,7 +108,7 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 
-## Stage 6 Daihiryu
+## Stage 6 
 Stage 6 is an all-aerial battle against a squadron of Japanese bombers (Daihiryu), but before reaching them, you'll have to battle smaller planes. There are also some modifiers that you can get during the battle. The Daihiryu are a total of 22 bigger planes, that will try to destroy you by shooting. When you destroy them all, the stage will be completed.
 
 Image | Name | Points | Hit points | Info 
@@ -122,7 +122,9 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 
-## Stage 7
+## Stage 7 
+Stage 4 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much "pow" items that if you shoot it, the "pow" will change to any modifier. Finally you'll have to battle the biggest aircraft carrier (Ise), while you are attacking, there won't be more planesm but Ise aircraft carrier will be shooting trying to destroy you.. When you beat him, the level will be completed.
+
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
