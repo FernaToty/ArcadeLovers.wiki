@@ -8,9 +8,9 @@ _ARCADE LOVERS logo_
 ![Alt Text](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/1943_The_Battle_of_Midway_Logo.svg/1200px-1943_The_Battle_of_Midway_Logo.svg.png)
 
 ## Game description
-1943 battle of Midway is a shoot'em up game developed in Japan by CapCom and lauched in 1987. This game is the follow up of the previous game which was 1942. The story of the game is mainly ispired from the battle between airships on the island of Midway in the Pacific Ocean in the middle of the Second World War.
+1943 battle of Midway is a shoot'em up game developed in Japan by CapCom and lauched in 1987. This game is the follow up of the previous game which was 1942. The story of the game is mainly ispired from the battle between aircrafts on the island of Midway over the Pacific Ocean in the middle of the Second World War.
 
-The game consists in shooting th most enemy airships possible without being shot down from a vertical scrolling point of view, it has many different levels, different class of enemies and different power-ups for shooting.
+The game consists in shooting the most enemy plains and airships possible without being shot down from a vertical scrolling point of view, it has many different levels, different class of enemies and different power-ups for shooting, it is a very common shoot'em up arcade game but it is aldo entertainingly good.
 
 ## Team
 
