@@ -1,6 +1,8 @@
-# **ARCADE LOVERS Project I: 1943 Battle of Midway**
+# **ARCADELOVERS Studios - Project I: 1943 Battle of Midway**
 
-(team logo image)
+Specialized in Games Development 
+
+![Arcade Lovers Logo](https://user-images.githubusercontent.com/73245381/110153588-8ce81400-7de3-11eb-9ae6-18625a8e83c9.png)
 
 _ARCADE LOVERS logo_
 
@@ -20,11 +22,11 @@ _Fernando Almendro Martí_:
  * Team leader
  * GitHub: [FernaToty](http://github.com/FernaToty)
 
-_Gerard Martínez Garcia_:
- * GitHub: [GerardMartinez02](https://github.com/GerardMartinez02)
-
 _Damià Fillat Fernández_:
  * GitHub: [Damii8zz](https://github.com/Damii8zz)
+
+_Gerard Martínez Garcia_:
+ * GitHub: [GerardMartinez02](https://github.com/GerardMartinez02)
 
 _Miguel Tamaño Garon_:
  * GitHub: [MiGoN](https://github.com/migon25)
@@ -37,3 +39,4 @@ _Miguel Tamaño Garon_:
 4. [UI](https://github.com/FernaToty/ArcadeLovers/wiki/UI)
 5. [Audio](https://github.com/FernaToty/ArcadeLovers/wiki/Audio)
 6. [Art](https://github.com/FernaToty/ArcadeLovers/wiki/Art)
+
