@@ -1,6 +1,14 @@
 # Workflow of menus
+
+attract player, high scores, end game, etc.
+
 # HUD Analysis
+
+each area of the in-game UI explained.
+
 # Spritesheet of UI
+
+typos, buttons, bars, icons, etc. 
 
 ## Section Index
 
