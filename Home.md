@@ -20,17 +20,28 @@ The game consists in shooting the most enemy plains and airships possible withou
 
 (Team Photo)
 
-_Fernando Almendro Martí_:
- * Team leader
+_Fernando Almendro Martí(Team leader)_:
+
+ * Managment
+ * Code
  * GitHub: [FernaToty](http://github.com/FernaToty)
 
 _Damià Fillat Fernández_:
+
+ * Art
+ * Code
  * GitHub: [Damii8zz](https://github.com/Damii8zz)
 
 _Gerard Martínez Garcia_:
+
+ * Q&A
+ * Code
  * GitHub: [GerardMartinez02](https://github.com/GerardMartinez02)
 
 _Miguel Tamaño Garon_:
+
+ * Design
+ * Code
  * GitHub: [MiGoN](https://github.com/migon25)
 
 ## Sections Index
