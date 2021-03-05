@@ -63,7 +63,7 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 ## Stage 3
-Stage 3 is a boss level that rewards players with a larger energy gauge and bonus points. The enemy airship can only attack in two different ways, by shooting in a pattern that alternates between three and five shots. Once the boss Akayo is defeated, the level has been completed the player passes to the next one.
+Stage 3 is a boss level that rewards players with a larger energy gauge and bonus points. The enemy airship can only attack in two different ways, by shooting in a pattern that alternates between three and five shots. Once the boss Ayako is defeated, the level has been completed the player passes to the next one.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -79,7 +79,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 4
-Stage 4 the super Ace ahs to shoot bigger and smaller planes. The "3-Way-shoot" item that ables the player to shoot in 3 different directions can be collected a pair of times during the air-battle. Finally you'll have to battle the bigest enemy of the stage that is "Ayako". After you defeat the enmey, the super Acer returns to the carrier and your energy is charged.
+Stage 4 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. At the beginning of the battle you can get the "shotgun" item, that destroys enemies bullets. You will be able to collect much "pow" items that if you shoot it, the "pow" will change to any modifier. Finally you'll have to battle the biggest boat (fuso), while you are attacking, there are little planes attacking at the same time. When you beat him, the level will be completed.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -94,6 +94,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 5
+Stage 5 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You can get some modifiers during the battle. Just before starting the final battle against thr biggest aircraft carrier (Akagi), you get a modifier in wich two little planes appear next to you. When you beat akagi, the level will be completed.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
