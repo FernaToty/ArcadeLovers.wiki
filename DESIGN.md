@@ -32,86 +32,90 @@ The game is set in the Pacific theater of World War II, off the coast of the Mid
 At the beginning of the game, the Super Ace is being bombed in a U.S. airship. As enemies bomb the airship, the player pilots the Super Ace as it takes flight to avoid crashing. With the Super Ace they can make use of the standard shotgun weapon to destroy the enemy plains and the three enemy ships that wait below, when the biggest enemy (Tone) is defeated stage 1 will be completed.
 
 Image | Name | Points | Hit points | Info 
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-
+------|------|--------|------------|------
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
 
 ## Stage 2
 Stage 2 the Super Ace must shoot boats, planes and an aircraft carrier. The special fruit icon can be collected at the beginning of the bigest enemy (Kaga). It is strategically located in the middle of the first two boats that the player will encounter. When the aircraft carrier has been disabled, no more fighter jets will be released and the player can move onto the next stage.
 
 Image | Name | Points | Hit points | Info 
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
+------|------|--------|------------|------
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
 
 ## Stage 3
 Stage 3 is a boss level that rewards players with a larger energy gauge and bonus points. The enemy airship can only attack in two different ways, by shooting in a pattern that alternates between three and five shots. Once the boss Akayo is defeated, the level has been completed the player passes to the next one.
 
 Image | Name | Points | Hit points | Info 
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
+------|------|--------|------------|------
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+
 
 ## Stage 4
 
 Image | Name | Points | Hit points | Info 
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
+------|------|--------|------------|------
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+
 
 ## Stage 5
 
 Image | Name | Points | Hit points | Info 
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
+------|------|--------|------------|------
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+
 
 ## Stage 6
 
 Image | Name | Points | Hit points | Info 
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
-      |      |        |            |
+------|------|--------|------------|------
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+
 
 ## Stage 7
 
