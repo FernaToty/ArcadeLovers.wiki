@@ -29,21 +29,59 @@ The game is set in the Pacific theater of World War II, off the coast of the Mid
 # Analysis of every level
 
 ## Stage 1
+At the beginning of the game, the Super Ace is being bombed in a U.S. airship. As enemies bomb the airship, the player pilots the Super Ace as it takes flight to avoid crashing. With the Super Ace they can make use of the standard shotgun weapon to destroy the enemy plains and the three enemy ships that wait below, when the boss Tone is defeated stage 1 will be completed.
+
+Image | Name | Points | Hit points | Info 
+------|------|--------|------------|------
+------|------|--------|------------|------
+------|------|--------|------------|------
+------|------|--------|------------|------
+
 ## Stage 2
+
+
 ## Stage 3
+
+
 ## Stage 4
+
+
 ## Stage 5
+
+
 ## Stage 6
+
+
 ## Stage 7
+
+
 ## Stage 8
+
+
 ## Stage 9
+
+
 ## Stage 10
+
+
 ## Stage 11
+
+
 ## Stage 12
+
+
 ## Stage 13
+
+
 ## Stage 14
+
+
 ## Stage 15
+
+
 ## Stage 16
+
+
 
 # Gamplay
 
