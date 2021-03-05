@@ -168,7 +168,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 10  
-Stage 8 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Mutsu), while you are attacking, there are little planes attacking at the same time and Mutsu is shooting projectiles. When you beat him, the level will be completed.
+Stage 10 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Mutsu), while you are attacking, there are little planes attacking at the same time and Mutsu is shooting projectiles. When you beat him, the level will be completed.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -182,7 +182,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 11 
-Stage 6 is an all-aerial battle against a squadron of Japanese bombers (Daihiryu), but before reaching them, you'll have to battle smaller planes. There are also some modifiers that you can get during the battle. Now the Daihiryu will be attacking with a total of 30 bigger planes, that will try to destroy you by shooting. When you destroy them all, the stage will be completed.
+Stage 11 is an all-aerial battle against a squadron of Japanese bombers (Daihiryu), but before reaching them, you'll have to battle smaller planes. There are also some modifiers that you can get during the battle. Now the Daihiryu will be attacking with a total of 30 bigger planes, that will try to destroy you by shooting. When you destroy them all, the stage will be completed.
 
 
 Image | Name | Points | Hit points | Info 
@@ -197,7 +197,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 12  
-Stage 8 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Yamashiro), while you are attacking, there are little planes attacking at the same time and Mutsu is shooting projectiles. When you beat him, the level will be completed.
+Stage 12 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Yamashiro), while you are attacking, there are little planes attacking at the same time and Yamashiro is shooting projectiles. When you beat him, the level will be completed.
 
 
 Image | Name | Points | Hit points | Info 
@@ -211,7 +211,8 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 
-## Stage 13
+## Stage 13  
+Stage 13 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest aircraft carrier (Soryu), while you are attacking, there are little planes attacking at the same time and Soryu is shooting projectiles. When you beat him, the level will be completed.
 
 
 Image | Name | Points | Hit points | Info 
@@ -225,7 +226,9 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 
-## Stage 14
+## Stage 14 
+Stage 14 is a boss level that rewards players with a larger energy gauge and bonus points. Now Ayako has much more live and power, the enemy airship can  attack in two different ways, by shooting in a pattern that alternates between three and five shots. Once the boss Ayako is defeated, the level has been completed the player passes to the next one.
+
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -238,7 +241,9 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 
-## Stage 15
+## Stage 15 
+Stage 15 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest War boats (Nagato), while you are attacking, there are little planes attacking at the same time and Nagato is shooting projectiles. When you beat him, the level will be completed.
+
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -252,6 +257,8 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 16
+Stage 16 is the final stage,  in this stage you'll be facing lots of planes of all sizes, the whole boat flote anf you'll be also facing the squadron of Japanese bombers (Daihiryu), that will try to destroy you. You'll be able to catch many modifiers. Finally you'll be facing the biggest war boat (Yamato), that will try to destroy you with all his power. It can shoot many projectiles at the same time, and there are also little planes fighting you 
+simultaneously. When you defeat Yamato, you complete the game, and it tells you the brief history of the battle of Midway and how and how United states beated Japan. 
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
