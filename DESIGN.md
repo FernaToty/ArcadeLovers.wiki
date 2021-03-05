@@ -283,6 +283,7 @@ By destroying formations of red ships, a POW icon is dropped, which refills a li
 # Controls
 
 The players pilot a P-38 Lightning. Controls are quite simple because it's played in an arcade box, there is a joystick and a button for each player. Button 1 fires main weapons, and button 2 performs two special actions that are : a loop maneuver like in 1942, or one of three special lightning attacks in exchange for some of the player's fuel. The joystick ables you to move right, up, left and down and diagonal in order to trough all screen directon. 
+
 ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fvintagearcade.net%2Fshop%2Farcade-games%2F1943-the-battle-of-midway-arcade-game%2F&psig=AOvVaw2i2WZfQ5jvD-9IOjkAYaE2&ust=1615046517301000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIjcoaXDme8CFQAAAAAdAAAAABAJ)
 ## Section Index
 
