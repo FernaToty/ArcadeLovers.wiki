@@ -20,11 +20,11 @@
     2.15 [Stage 15](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-15)
     2.16 [Stage 16](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-16)
 
-3 [Gamplay](https://github.com/FernaToty/ArcadeLovers/wiki/Design#gamplay)
+3. [Gamplay](https://github.com/FernaToty/ArcadeLovers/wiki/Design#gamplay)
 
-4 [Mechanics](https://github.com/FernaToty/ArcadeLovers/wiki/Design#mechanics)
+4. [Mechanics](https://github.com/FernaToty/ArcadeLovers/wiki/Design#mechanics)
 
-5 [Controls](https://github.com/FernaToty/ArcadeLovers/wiki/Design#controls)
+5. [Controls](https://github.com/FernaToty/ArcadeLovers/wiki/Design#controls)
 
 # Narrative Structure
 
