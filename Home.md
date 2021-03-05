@@ -16,16 +16,6 @@ The game consists in shooting the most enemy plains and airships possible withou
 
 ![1943 ScreenShots](https://user-images.githubusercontent.com/73245381/110165533-5a461780-7df3-11eb-9fde-0209e598614d.gif)
 
-![screenshoot](https://user-images.githubusercontent.com/73245381/110165247-f7ed1700-7df2-11eb-8d3f-d0a3487d9cbd.gif)
-
-![1943 Starting page](https://user-images.githubusercontent.com/73245381/110158609-e2bfba80-7de9-11eb-918c-42b80c5abce3.png)
-
-![1943 1nd ScreenShoot](https://user-images.githubusercontent.com/73245381/110158817-231f3880-7dea-11eb-9f8e-25397e48064f.png)
-
-![1943 2st ScreenShoot](https://user-images.githubusercontent.com/73245381/110155683-43e58f00-7de6-11eb-942e-0f99a475490e.png)
-
-![1943 Boss](https://user-images.githubusercontent.com/73245381/110158161-51504880-7de9-11eb-9d2d-1e76b409681d.png)
-
 ## Team
 
 (Team Photo)
