@@ -1,0 +1,57 @@
+## Section Content: 
+* [Narrative Structure](https://github.com/FernaToty/ArcadeLovers/wiki/%2A%2ADESIGN%2A%2A/_edit#narrative-structure)
+* [Analysis of every level](https://github.com/FernaToty/ArcadeLovers/wiki/%2A%2ADESIGN%2A%2A/_edit#analysis-of-every-level)
+  * Stage 1
+  * Stage 2
+  * Stage 3
+  * Stage 4
+  * Stage 5
+  * Stage 6
+  * Stage 7
+  * Stage 8
+  * Stage 9
+  * Stage 10
+  * Stage 11
+  * Stage 12
+  * Stage 13
+  * Stage 14
+  * Stage 15
+  * Stage 16
+
+* [Gamplay](https://github.com/FernaToty/ArcadeLovers/wiki/%2A%2ADESIGN%2A%2A/_edit#gamplay)
+* [Mechanics](https://github.com/FernaToty/ArcadeLovers/wiki/%2A%2ADESIGN%2A%2A/_edit#mechanics)
+* [Controls](https://github.com/FernaToty/ArcadeLovers/wiki/%2A%2ADESIGN%2A%2A/_edit#controls)
+
+# Narrative Structure
+
+> The game is set in the Pacific theater of World War II, off the coast of the Midway Atoll. The goal is to attack the Japanese air fleet that bombed the American aircraft carrier, pursue all Japanese air and sea forces, fly through the 16 stages of play, and make their way to the Japanese battleship Yamato and destroy her. 11 of these stages consist of an air-to-sea battle (with a huge battleship or an aircraft carrier as the stage boss), while 5 stages consist of an all-aerial battle against a squadron of Japanese bombers with a mother bomber at the end.
+
+# Analysis of every level
+
+## Stage 1
+## Stage 2
+## Stage 3
+## Stage 4
+## Stage 5
+## Stage 6
+## Stage 7
+## Stage 8
+## Stage 9
+## Stage 10
+## Stage 11
+## Stage 12
+## Stage 13
+## Stage 14
+## Stage 15
+## Stage 16
+
+# Gamplay
+
+In this game players control the Lockheed P-38 Lightning, which became the series staple ship. Gameplay is similar to the predecessor, with one button for shooting and a second button used for looping or to unleash a powerful screen-clearing attack. This game ditches the lives from the previous game in favor of a ever-decreasing fuel gauge which works as a health meter. When the fuel gauge is depleted, the game is over.
+
+By destroying formations of red ships, a POW icon is dropped, which refills a little of the fuel gauge. By shooting the POW it will cycle between the various weapons available, which can then be picked to equip it to the ship. Special weapons have limited ammunition, but by picking the same weapon again the ammo is refilled. Various items can also be found by shooting specific spots on the scenery, which will grant score bonuses.
+
+# Mechanics
+
+# Controls
+
