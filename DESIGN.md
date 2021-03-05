@@ -167,7 +167,8 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 
-## Stage 10 Mutsu 
+## Stage 10  
+Stage 8 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Mutsu), while you are attacking, there are little planes attacking at the same time and Mutsu is shooting projectiles. When you beat him, the level will be completed.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -180,7 +181,9 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 
-## Stage 11
+## Stage 11 
+Stage 6 is an all-aerial battle against a squadron of Japanese bombers (Daihiryu), but before reaching them, you'll have to battle smaller planes. There are also some modifiers that you can get during the battle. Now the Daihiryu will be attacking with a total of 30 bigger planes, that will try to destroy you by shooting. When you destroy them all, the stage will be completed.
+
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -193,7 +196,9 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 
-## Stage 12
+## Stage 12  
+Stage 8 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Yamashiro), while you are attacking, there are little planes attacking at the same time and Mutsu is shooting projectiles. When you beat him, the level will be completed.
+
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -207,6 +212,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 13
+
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
