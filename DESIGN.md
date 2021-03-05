@@ -79,6 +79,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 4
+Stage 4 the super Ace ahs to shoot bigger and smaller planes. The "3-Way-shoot" item that ables the player to shoot in 3 different directions can be collected a pair of times during the air-battle. Finally you'll have to battle the bigest enemy of the stage that is "Ayako". After you defeat the enmey, the super Acer returns to the carrier and your energy is charged.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
