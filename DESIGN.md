@@ -31,7 +31,7 @@ The game is set in the Pacific theater of World War II, off the coast of the Mid
 The goal is to attack the Japanese air fleet that bombed the American aircraft carrier. There are a total of 16 different stages to play with the final objective to destroy the Japanese battleship Yamato. 11 of these stages consist on an air-to-sea battle(with a huge battleship or an aircraft carrier as the stage boss), while 5 levels consist of an all-aerial battle against a squadron of Japanese bombers with a mother bomber at the end.
 
 ## Stage 1
-At the beginning of the game, the Super Ace is being bombed in a U.S. airship. As enemies bomb the airship, the player pilots the Super Ace as it takes flight to avoid crashing. With the Super Ace they can make use of the standard shotgun weapon to destroy the enemy plains and the three enemy ships that wait below, when the biggest enemy (Tone) is defeated stage 1 will be completed.
+At the beginning of the game, the Super Ace is being bombed in a U.S. airship. As enemies bomb the airship, the player pilots the Super Ace as it takes flight to avoid crashing. With the Super Ace they can make use of the standard shotgun weapon to destroy the enemy plains and the three enemy ships that wait below, when the biggest enemy (Tone) is defeated stage 1 will be completed. At the end of the stage you recive a bonus and your energy gets charged.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -46,7 +46,7 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 ## Stage 2
-Stage 2 the Super Ace must shoot boats, planes and an aircraft carrier. The special fruit icon can be collected at the beginning of the bigest enemy (Kaga). It is strategically located in the middle of the first two boats that the player will encounter. When the aircraft carrier has been disabled, no more fighter jets will be released and the player can move onto the next stage.
+Stage 2 the Super Ace must shoot boats, planes and an aircraft carrier. The special fruit icon can be collected at the beginning of the bigest enemy (Kaga). It is strategically located in the middle of the first two boats that the player will encounter. When the aircraft carrier has been disabled, no more fighter jets will be released and the player can move onto the next stage. At the end of the stage you recive a bonus and your energy gets charged.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -63,7 +63,7 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 ## Stage 3
-Stage 3 is a boss level that rewards players with a larger energy gauge and bonus points. The enemy airship can only attack in two different ways, by shooting in a pattern that alternates between three and five shots. Once the boss Ayako is defeated, the level has been completed the player passes to the next one.
+Stage 3 is a boss level that rewards players with a larger energy gauge and bonus points. The enemy airship can only attack in two different ways, by shooting in a pattern that alternates between three and five shots. Once the boss Ayako is defeated, the level has been completed the player passes to the next one. At the end of the stage you recive a bonus and your energy gets charged.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -79,7 +79,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 4
-Stage 4 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. At the beginning of the battle you can get the "shotgun" item, that destroys enemies bullets. You will be able to collect much "pow" items that if you shoot it, the "pow" will change to any modifier. Finally you'll have to battle the biggest boat (fuso), while you are attacking, there are little planes attacking at the same time. When you beat him, the level will be completed.
+Stage 4 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. At the beginning of the battle you can get the "shotgun" item, that destroys enemies bullets. You will be able to collect much "pow" items that if you shoot it, the "pow" will change to any modifier. Finally you'll have to battle the biggest boat (fuso), while you are attacking, there are little planes attacking at the same time. When you beat him, the level will be completed. At the end of the stage you recive a bonus and your energy gets charged.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -94,7 +94,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 5
-Stage 5 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You can get some modifiers during the battle. Just before starting the final battle against thr biggest aircraft carrier (Akagi), you get a modifier in wich two little planes appear next to you. When you beat akagi, the level will be completed.
+Stage 5 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You can get some modifiers during the battle. Just before starting the final battle against thr biggest aircraft carrier (Akagi), you get a modifier in wich two little planes appear next to you. When you beat akagi, the level will be completed. At the end of the stage you recive a bonus and your energy gets charged.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -109,7 +109,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 6 
-Stage 6 is an all-aerial battle against a squadron of Japanese bombers (Daihiryu), but before reaching them, you'll have to battle smaller planes. There are also some modifiers that you can get during the battle. The Daihiryu are a total of 22 bigger planes, that will try to destroy you by shooting. When you destroy them all, the stage will be completed.
+Stage 6 is an all-aerial battle against a squadron of Japanese bombers (Daihiryu), but before reaching them, you'll have to battle smaller planes. There are also some modifiers that you can get during the battle. The Daihiryu are a total of 22 bigger planes, that will try to destroy you by shooting. When you destroy them all, the stage will be completed. At the end of the stage you recive a bonus and your energy gets charged.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -123,7 +123,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 7 
-Stage 7 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much "pow" items that if you shoot it, the "pow" will change to any modifier. Finally you'll have to battle the biggest aircraft carrier (Ise), while you are attacking, there won't be more planesm but Ise aircraft carrier will be shooting trying to destroy you.. When you beat him, the level will be completed.
+Stage 7 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much "pow" items that if you shoot it, the "pow" will change to any modifier. Finally you'll have to battle the biggest aircraft carrier (Ise), while you are attacking, there won't be more planesm but Ise aircraft carrier will be shooting trying to destroy you.. When you beat him, the level will be completed. At the end of the stage you recive a bonus and your energy gets charged.
 
 
 Image | Name | Points | Hit points | Info 
@@ -138,7 +138,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 8 
-Stage 8 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Hiryu), while you are attacking, there are little planes attacking at the same time. When you beat him, the level will be completed.
+Stage 8 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Hiryu), while you are attacking, there are little planes attacking at the same time. When you beat him, the level will be completed. At the end of the stage you recive a bonus and your energy gets charged.
 
 
 Image | Name | Points | Hit points | Info 
@@ -153,7 +153,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 9 
-Stage 9 is a boss level that rewards players with a larger energy gauge and bonus points. The enemy airship can only attack in two different ways, by shooting in a pattern that alternates between three and five shots. Once the boss Ayako is defeated, the level has been completed the player passes to the next one.
+Stage 9 is a boss level that rewards players with a larger energy gauge and bonus points. The enemy airship can only attack in two different ways, by shooting in a pattern that alternates between three and five shots. Once the boss Ayako is defeated, the level has been completed the player passes to the next one. At the end of the stage you recive a bonus and your energy gets charged.
 
 
 Image | Name | Points | Hit points | Info 
@@ -168,7 +168,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 10  
-Stage 10 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Mutsu), while you are attacking, there are little planes attacking at the same time and Mutsu is shooting projectiles. When you beat him, the level will be completed.
+Stage 10 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Mutsu), while you are attacking, there are little planes attacking at the same time and Mutsu is shooting projectiles. When you beat him, the level will be completed. At the end of the stage you recive a bonus and your energy gets charged.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -182,7 +182,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 11 
-Stage 11 is an all-aerial battle against a squadron of Japanese bombers (Daihiryu), but before reaching them, you'll have to battle smaller planes. There are also some modifiers that you can get during the battle. Now the Daihiryu will be attacking with a total of 30 bigger planes, that will try to destroy you by shooting. When you destroy them all, the stage will be completed.
+Stage 11 is an all-aerial battle against a squadron of Japanese bombers (Daihiryu), but before reaching them, you'll have to battle smaller planes. There are also some modifiers that you can get during the battle. Now the Daihiryu will be attacking with a total of 30 bigger planes, that will try to destroy you by shooting. When you destroy them all, the stage will be completed. At the end of the stage you recive a bonus and your energy gets charged.
 
 
 Image | Name | Points | Hit points | Info 
@@ -197,7 +197,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 12  
-Stage 12 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Yamashiro), while you are attacking, there are little planes attacking at the same time and Yamashiro is shooting projectiles. When you beat him, the level will be completed.
+Stage 12 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Yamashiro), while you are attacking, there are little planes attacking at the same time and Yamashiro is shooting projectiles. When you beat him, the level will be completed. At the end of the stage you recive a bonus and your energy gets charged.
 
 
 Image | Name | Points | Hit points | Info 
@@ -212,7 +212,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 13  
-Stage 13 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest aircraft carrier (Soryu), while you are attacking, there are little planes attacking at the same time and Soryu is shooting projectiles. When you beat him, the level will be completed.
+Stage 13 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest aircraft carrier (Soryu), while you are attacking, there are little planes attacking at the same time and Soryu is shooting projectiles. When you beat him, the level will be completed. At the end of the stage you recive a bonus and your energy gets charged.
 
 
 Image | Name | Points | Hit points | Info 
@@ -227,7 +227,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 14 
-Stage 14 is a boss level that rewards players with a larger energy gauge and bonus points. Now Ayako has much more live and power, the enemy airship can  attack in two different ways, by shooting in a pattern that alternates between three and five shots. Once the boss Ayako is defeated, the level has been completed the player passes to the next one.
+Stage 14 is a boss level that rewards players with a larger energy gauge and bonus points. Now Ayako has much more live and power, the enemy airship can  attack in two different ways, by shooting in a pattern that alternates between three and five shots. Once the boss Ayako is defeated, the level has been completed the player passes to the next one. At the end of the stage you recive a bonus and your energy gets charged.
 
 
 Image | Name | Points | Hit points | Info 
@@ -242,7 +242,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 15 
-Stage 15 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest War boats (Nagato), while you are attacking, there are little planes attacking at the same time and Nagato is shooting projectiles. When you beat him, the level will be completed.
+Stage 15 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest War boats (Nagato), while you are attacking, there are little planes attacking at the same time and Nagato is shooting projectiles. When you beat him, the level will be completed. At the end of the stage you recive a bonus and your energy gets charged.
 
 
 Image | Name | Points | Hit points | Info 
@@ -258,7 +258,7 @@ Image | Name | Points | Hit points | Info
 
 ## Stage 16
 Stage 16 is the final stage,  in this stage you'll be facing lots of planes of all sizes, the whole boat flote anf you'll be also facing the squadron of Japanese bombers (Daihiryu), that will try to destroy you. You'll be able to catch many modifiers. Finally you'll be facing the biggest war boat (Yamato), that will try to destroy you with all his power. It can shoot many projectiles at the same time, and there are also little planes fighting you 
-simultaneously. When you defeat Yamato, you complete the game, and it tells you the brief history of the battle of Midway and how and how United states beated Japan. 
+simultaneously. When you defeat Yamato, you complete the game, and it tells you the brief history of the battle of Midway and how and how United states beated Japan. At the end of the stage you recive a bonus and your energy gets charged.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -281,6 +281,8 @@ By destroying formations of red ships, a POW icon is dropped, which refills a li
 # Mechanics
 
 # Controls
+
+The players pilot a P-38 Lightning. Controls are quite simple because it's played in an arcade box, there is a joystick and a button for each player. Button 1 fires main weapons, and button 2 performs two special actions that are : a loop maneuver like in 1942, or one of three special lightning attacks in exchange for some of the player's fuel. The joystick ables you to move right, up, left and down and diagonal in order to trough all screen directon. 
 
 ## Section Index
 
