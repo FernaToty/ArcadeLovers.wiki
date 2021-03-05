@@ -1,6 +1,6 @@
 ## Section Content: 
 * [Narrative Structure](https://github.com/FernaToty/ArcadeLovers/wiki/Design#narrative-structure)
-* [Analysis of every level](https://github.com/FernaToty/ArcadeLovers/wiki/%2A%2ADESIGN%2A%2A/_edit#analysis-of-every-level)
+* [Analysis of every level](https://github.com/FernaToty/ArcadeLovers/wiki/Design#analysis-of-every-level)
   * [Stage 1](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-1)
   * [Stage 2](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-2)
   * [Stage 3](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-3)
@@ -18,9 +18,9 @@
   * [Stage 15](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-15)
   * [Stage 16](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-16)
 
-* [Gamplay](https://github.com/FernaToty/ArcadeLovers/wiki/Design#narrative-gamplay)
-* [Mechanics](https://github.com/FernaToty/ArcadeLovers/wiki/Design#narrative-mechanics)
-* [Controls](https://github.com/FernaToty/ArcadeLovers/wiki/Design#narrative-controls)
+* [Gamplay](https://github.com/FernaToty/ArcadeLovers/wiki/Design#gamplay)
+* [Mechanics](https://github.com/FernaToty/ArcadeLovers/wiki/Design#mechanics)
+* [Controls](https://github.com/FernaToty/ArcadeLovers/wiki/Design#controls)
 
 # Narrative Structure
 
