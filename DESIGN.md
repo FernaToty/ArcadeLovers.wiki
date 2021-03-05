@@ -152,7 +152,9 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 
-## Stage 9
+## Stage 9 
+Stage 9 is a boss level that rewards players with a larger energy gauge and bonus points. The enemy airship can only attack in two different ways, by shooting in a pattern that alternates between three and five shots. Once the boss Ayako is defeated, the level has been completed the player passes to the next one.
+
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
@@ -165,7 +167,7 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 
-## Stage 10
+## Stage 10 Mutsu 
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
