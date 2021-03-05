@@ -123,7 +123,7 @@ Image | Name | Points | Hit points | Info
 
 
 ## Stage 7 
-Stage 4 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much "pow" items that if you shoot it, the "pow" will change to any modifier. Finally you'll have to battle the biggest aircraft carrier (Ise), while you are attacking, there won't be more planesm but Ise aircraft carrier will be shooting trying to destroy you.. When you beat him, the level will be completed.
+Stage 7 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much "pow" items that if you shoot it, the "pow" will change to any modifier. Finally you'll have to battle the biggest aircraft carrier (Ise), while you are attacking, there won't be more planesm but Ise aircraft carrier will be shooting trying to destroy you.. When you beat him, the level will be completed.
 
 
 Image | Name | Points | Hit points | Info 
@@ -137,7 +137,9 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 
 
-## Stage 8
+## Stage 8 
+Stage 8 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Hiryu), while you are attacking, there are little planes attacking at the same time. When you beat him, the level will be completed.
+
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
