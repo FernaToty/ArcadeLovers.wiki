@@ -1,6 +1,7 @@
 ## Section Content: 
 1. [Narrative Structure](https://github.com/FernaToty/ArcadeLovers/wiki/Design#narrative-structure)
 2. [Analysis of every level](https://github.com/FernaToty/ArcadeLovers/wiki/Design#analysis-of-every-level)
+
   2.1 [Stage 1](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-1)
   2.2 [Stage 2](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-2)
   2.3 [Stage 3](https://github.com/FernaToty/ArcadeLovers/wiki/Design#stage-3)
