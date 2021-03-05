@@ -6,7 +6,7 @@ Specialized in Games Development
 
 _ARCADE LOVERS logo_
 
-## Game title
+## Game Title
 ![Alt Text](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/1943_The_Battle_of_Midway_Logo.svg/1200px-1943_The_Battle_of_Midway_Logo.svg.png)
 
 ## Game description
