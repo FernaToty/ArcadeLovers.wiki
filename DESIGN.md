@@ -1,22 +1,22 @@
 ## Section Content: 
 * [Narrative Structure](https://github.com/FernaToty/ArcadeLovers/wiki/%2A%2ADESIGN%2A%2A/_edit#narrative-structure)
 * [Analysis of every level](https://github.com/FernaToty/ArcadeLovers/wiki/%2A%2ADESIGN%2A%2A/_edit#analysis-of-every-level)
-  * Stage 1
-  * Stage 2
-  * Stage 3
-  * Stage 4
-  * Stage 5
-  * Stage 6
-  * Stage 7
-  * Stage 8
-  * Stage 9
-  * Stage 10
-  * Stage 11
-  * Stage 12
-  * Stage 13
-  * Stage 14
-  * Stage 15
-  * Stage 16
+  * [Stage 1](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-1)
+  * [Stage 2](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-2)
+  * [Stage 3](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-3)
+  * [Stage 4](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-4)
+  * [Stage 5](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-5)
+  * [Stage 6](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-6)
+  * [Stage 7](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-7)
+  * [Stage 8](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-8)
+  * [Stage 9](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-9)
+  * [Stage 10](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-10)
+  * [Stage 11](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-11)
+  * [Stage 12](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-12)
+  * [Stage 13](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-13)
+  * [Stage 14](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-14)
+  * [Stage 15](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-15)
+  * [Stage 16](https://github.com/FernaToty/ArcadeLovers/wiki/DESIGN/_edit#stage-16)
 
 * [Gamplay](https://github.com/FernaToty/ArcadeLovers/wiki/%2A%2ADESIGN%2A%2A/_edit#gamplay)
 * [Mechanics](https://github.com/FernaToty/ArcadeLovers/wiki/%2A%2ADESIGN%2A%2A/_edit#mechanics)
