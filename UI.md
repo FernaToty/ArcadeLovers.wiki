@@ -11,6 +11,7 @@ The game UI is simple. At the very start of the game there is the screen title w
 ![title screen](https://www.oldgames.sk/images/assets/nes/1943-the-battle-of-midway/scrTitle.png)
 ![intro screen](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/UI/game%20intro%20story.png?raw=true)
 ![pts upgrader](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/UI/game%20pts%20upgrader.png?raw=true)
+![scrn gmeplay](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/UI/screen%20gamplay.png?raw=true)
 
 # HUD Analysis
 
