@@ -9,6 +9,7 @@ The first thing that we see when we play the game is how the cabinet is decorate
 The game UI is simple. At the very start of the game there is the screen title where the machine asks the player to insert a coin to play the game. After the coin inserted, the game starts with an introduction of the storty,
 
 ![title screen](https://www.oldgames.sk/images/assets/nes/1943-the-battle-of-midway/scrTitle.png)
+![intro screen](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/UI/game%20intro%20story.png?raw=true)
 
 
 # HUD Analysis
