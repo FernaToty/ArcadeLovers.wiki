@@ -6,12 +6,16 @@ The first thing that we see when we play the game is how the cabinet is decorate
   <img width="396" height="300" src="https://lh3.googleusercontent.com/proxy/5LbUWDI9YnRdGLP4PvcSBnIntiztiT76D-nUKmIiKXBYivXSD1pYnsST0awaa6EZUf8VPNoA1KSv9S4uDS83nkavbWD4xDo7PcGaYV86">
 </p>
 
-The game UI is simple. At the very start of the game there is the screen title where the machine asks the player to insert a coin to play the game. After the coin inserted, the game starts with an introduction of the storty and then it gives the player to upgrade his plane, it can be its power, defence, energy or the weapon damage.
+The game UI is simple. At the very start of the game there is the screen title where the machine asks the player to insert a coin to play the game. After the coin inserted, the game starts with an introduction of the story and then it gives the player to upgrade his plane, it can be its power, defence, energy or the weapon damage.
+There are other different screens UIs such as highscores and scene changes like game overs or the level that has been completed.
 
 ![title screen](https://www.oldgames.sk/images/assets/nes/1943-the-battle-of-midway/scrTitle.png)
 ![intro screen](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/UI/game%20intro%20story.png?raw=true)
 ![pts upgrader](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/UI/game%20pts%20upgrader.png?raw=true)
 ![scrn gmeplay](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/UI/screen%20gamplay.png?raw=true)
+![Highscr scrn](https://tcrf.net/images/2/2d/1943ArcTitle.png)
+![msion cmplte](https://www.arcade-museum.com/images/118/118124162710.png)
+
 
 # HUD Analysis
 
