@@ -29,7 +29,7 @@ The gamplay UI is ordered in a understandable way, meaning that it can be intuit
 
 # Spritesheet of UI
 
-Here are the UI [sprite sheets & character](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/UI) used for this game.
+Here are the UI [sprite sheets & character](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/UI/UI%20sprites%20%26%20chars) used for this game.
 
 ## Section Index
 
