@@ -19,7 +19,9 @@ There are other different screens UIs such as highscores and scene changes like 
 
 # HUD Analysis
 
-each area of the in-game UI explained.
+The gamplay UI is ordered in a understandable way, meaning that it can be intuitive On the top left there is the player current score, in the top middle there is the highscore and right bellow it there are some 'R' that represents the dodge that can be used while playing. At the bottom of the screen we can identify the life of the player where every level of its lives are diferenciated between three colors (yellow, orange and red), when the player's character has been touched many times for it to die, this bar is empties and the game asks to continue or store the score of the player by asking three characters to store it into the machine. Under the life bar there is the power-up bar that represents the power-up that has been collected recently and next to it there is the countdown of its usability.
+
+![gmplay scrn](https://upload.wikimedia.org/wikipedia/en/6/6f/1943_arcade.png)
 
 # Spritesheet of UI
 
