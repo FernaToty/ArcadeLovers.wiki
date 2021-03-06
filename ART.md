@@ -30,6 +30,29 @@ Despite it seems easy to create art and design models with the pixel art style, 
 
 ## Covers
 
+In the next images we can see some different covers of the game, those ones are the different designs and art styles that some of the consoles of the 90's used to represent the videogame itself. 
+
+Here we can a lot of variety since the game was a great success. 
+
+For the Atari ST, which had repercussion in France, Germany, Italy and United Kingdom we have:
+· Front Cover: 
+
+
+
+
+
+· Back Cover:
+
+
+
+
+
+
+
+
+
+
+ the Neo-Geo CD console. One of them is japanese and the other one should be the cover for the USA and Europe versions. In both we can see how should be in the reality a ship as the one in the game
 analysis of the game art mood (humoristic, sci-fi, …) along with concept art.
 
 # Sprites
