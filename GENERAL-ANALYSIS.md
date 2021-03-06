@@ -26,8 +26,7 @@ It consists of 45 levels witout a background story or plot given. The player con
    ![Alt text](https://miro.medium.com/max/1838/1*_cid8kb1L0cYYB7XHhtMtg.png)
 
 # Market Positioning
-
-(Research it)
+This game was successfully enough to be one of the most popular arcade games in 1987 in Japan, since it was released worldwide it became even more popular and ended up top sixteenth best arcade game in 1988.
 
 # Technical Profile
 
