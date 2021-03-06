@@ -15,7 +15,7 @@ _1943 Battle of Midway cabinet sign_
 * **[B-Wings (1984)](https://en.wikipedia.org/wiki/B-Wings)**: This game is the first home release of *[Data East](https://en.wikipedia.org/wiki/Data_East)* for the platform, they were the developers and publishers of this game on 1984 on Arcade and then it was introduced to NES too.
 It consists of 45 levels witout a background story or plot given. The player controls an aircraft which collects weapon power-up parts to progress through the levels and destroy enemy bosses.
 
-   ![Alt text](https://lh3.googleusercontent.com/proxy/2tnySCO6Ihr-cxFSk-VDfjCcGG46D0xp6Nfs9tJTg7KtJqli3-N8BaXDJtLXFc552V_E83H7AV7NhUAD4NcgCrtXGB3dk62IKd38NiRAK3YhkR2pxey4TZLaJhwaDWeGa5830is9IOfrqBMcxuc)
+   ![Alt text](https://lh3.googleusercontent.com/proxy/q0F_z5Fu0LkH2vjYKPraidK0TY9m5jiXGbHelfK6Z6SOwg6gqdCc7Gdz92onMFQ-eL2j9HlV9whpwRDClgek12xdX7EX1Eilpm58-KFN8MAmMGa6dta62tgnt4ec7irM-NqXVJJkMMGZS9n72RA)
 
 * **[Gunbird (1994)](https://en.wikipedia.org/wiki/Gunbird)**: A game developed by *[Psyko](https://en.wikipedia.org/wiki/Psikyo)* and it was released on 1994 in Japan and published in North America by *[Jaleco](https://en.wikipedia.org/wiki/Jaleco)*.
 
