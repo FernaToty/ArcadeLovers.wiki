@@ -1,3 +1,26 @@
+
+# Section Content
+
+1. Mood analysis and Concept Art
+
+· Covers
+
+· Game Manual
+
+· Art Work
+
+2. Sprites
+
+· Sequences
+
+· Principal Character, Enemies and Implementations 
+
+· UI 
+
+· Stages 
+	
+3. Level Art
+
 # Mood analysis
 
 analysis of the game art mood (humoristic, sci-fi, …) along with concept art.
