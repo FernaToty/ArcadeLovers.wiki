@@ -152,6 +152,8 @@ By destroying formations of red ships, a POW icon is dropped, which refills a li
 
 When talking about the mechanics of the 1943: Battle of Midway, the game lets the Super Ace to move in all directons, left, right, up, down and diagonal, through the screen in order to dodge all the possible enemy bullets in all directions. The Super Ace, can fire the weapons and is able to do loop maneuvers and do special lightning attacks. The enemy planes appear in the scene from the upper part of the scene and from the sides, and depending on the enemy type of plane they have different movements. There is the "POW" item, that it will be appearing during the battle, wich boosts the Super Ace, and every time you shoot the "POW" item, it will be changing between the "shotgun" powerup which destroys enemy bullets, the "3-way-shot" wich lets the Super Ace shot in 3 different directions, the "automatic fire", wich lets the Super Ace shoot 8 times while the button is pressed, and the "super-shell" wich shoots continously while the button is pressed and doubles the damage of normal bullets.
 
+The difficulty of the game increases every stage you are completing, there will be appearing more enemies and and the enemies will be harder to beat.
+
 # Controls
 
 The players pilot a P-38 Lightning. Controls are quite simple because it's played in an arcade box, there is a joystick and a button for each player. Button 1 fires main weapons, and button 2 performs two special actions that are : a loop maneuver like in 1942, or one of three special lightning attacks in exchange for some of the player's fuel. The joystick ables you to move right, up, left and down and diagonal in order to trhough all screen directon. 
