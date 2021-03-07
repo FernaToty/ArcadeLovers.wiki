@@ -41,7 +41,15 @@
 
 # FX
 
-List of effects that the game use and the events that fire them (use wav format).
+All the FX of 1943 game:
+
+- ()[https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00000.wav]
+- ()[]
+- ()[]
+- ()[]
+- ()[]
+- ()[]
+- ()[]
 
 
 ## Section Index
