@@ -112,8 +112,46 @@ What we can conclude from here is that all these drawings tried to follow a simi
 # Sprites
 
 Our Spritesheets are separated by Sequences, Principal / Enemies Characters, Effects, UI(User Interface) and the Stages.
+
+## Sequences
+
+In this section we have putted all the sprites that are non directly integrated in the gamplay of the game, is for this reason that here we can see some rare sprites with better graphics than in the current game. 
+
+Click here to see the sprites of the Sequences. 
+
+## Principal / Enemies Characters
+
+In the Principal / Enemies Characters we can find all the sprites from the planes, ships and every interactive character of the game; our brave and principal character with his characteristic yellow plane, the different enemy ships and the enemy planes with their different variants. 
+
+Click here to see the sprites of the Characters. 
+
+## Effects
+
+This folder has been divided in 4 different types of effects. All depending on the different functions they perform throughout the game. We have devided this functions into: 
+
+· Bullets
+
+· Explosions
+
+· Map Effects
+
+· Power Ups
+
+Click here to see the sprites of the Effects. 
+
+## UI(User Interface) 
+
+In the UI we can find all the sprites that shape the interface of the game, basically here we have all the sprites that compose the HUD from the main game. The text used for the all game, the letters and numbers of the high score and the life bar. 
+
+Click here to see the sprites of UI. 
+
+## Stages
+
+The stages folder is divided into the parts that compose the all stage. 
+
+Click here to see the sprites of the Stages. 
  
-All sprite sheets as png with transparency: characters, items explosions, etc. This should include all animations and be ordered correctly.
+_______All sprite sheets as png with transparency: characters, items explosions, etc. This should include all animations and be ordered correctly.
 
 # Level art
 
