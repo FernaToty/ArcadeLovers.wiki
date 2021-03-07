@@ -115,48 +115,46 @@ What we can conclude from here is that all these drawings tried to follow a simi
 
 # Sprites
 
-Our Spritesheets are separated by Sequences, Principal / Enemies Characters, Effects, UI(User Interface) and the Stages.
+Our Spritesheets are separated by Sequences, [Principal character](), [Enemies](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters), [Effects](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Effects), [UI(User Interface)](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/UI) and the [Stages](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Stages).
 
-## Sequences
+### Sequences
 
 In this section we have putted all the sprites that are non directly integrated in the gamplay of the game, is for this reason that here we can see some rare sprites with better graphics than in the current game. 
 
-Click here to see the sprites of the Sequences. 
+Click here to see the sprites of the [Sequences](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Sequences). 
 
-## Principal / Enemies Characters
+### Principal / Enemies Characters
 
-In the Principal / Enemies Characters we can find all the sprites from the planes, ships and every interactive character of the game; our brave and principal character with his characteristic yellow plane, the different enemy ships and the enemy planes with their different variants. 
+In the Principal & Enemies we can find all the sprites from the [planes](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes), [ships](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Ships) and every interactive character of the game; our brave and [principal character](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Principal%20Character) with his characteristic yellow plane, the different enemy ships and the enemy planes with their different variants. 
 
-Click here to see the sprites of the Characters. 
+Click here to see the sprites of the [Characters](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters). 
 
-## Effects
+### Effects
 
 This folder has been divided in 4 different types of effects. All depending on the different functions they perform throughout the game. We have devided this functions into: 
 
-· Bullets
+* [Bullets](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Effects/Bullets)
 
-· Explosions
+* [Explosions](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Effects/Explosions)
 
-· Map Effects
+* [Map Effects](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Effects/Map%20Effects)
 
-· Power Ups
+* [Power Ups](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Effects/Power%20Ups)
 
 Click here to see the sprites of the Effects. 
 
-## UI(User Interface) 
+### UI(User Interface) 
 
-In the UI we can find all the sprites that shape the interface of the game, basically here we have all the sprites that compose the HUD from the main game. The text used for the all game, the letters and numbers of the high score and the life bar. 
+In the UI we can find all the sprites that shape the interface of the game, basically here we have all the sprites that compose the HUD from the main game. The text used for the all game, the [letters and numbers of the high score](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/UI/Text.png?raw=true) and the [life bar](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/UI/life%20bars%20sprite%20sheet.png?raw=true). 
 
-Click here to see the sprites of UI. 
+Click here to see the sprites of [UI](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/UI). 
 
-## Stages
+### Stages
 
 The stages folder is divided into the parts that compose the all stage. 
 
-Click here to see the sprites of the Stages. 
+Click here to see the sprites of the [Stages](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Stages). 
  
-_______All sprite sheets as png with transparency: characters, items explosions, etc. This should include all animations and be ordered correctly.
-
 # Level art
 
 Analysis of each level art and it’s tileset ready to be used as a png.
