@@ -42,12 +42,13 @@ Image | Name | Points | Hit points | Info
 ![Enemy plane 4](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20plane%204.png?raw=true)  |  Enemy Plane 4    |        |            |
 ![Enemy plane 5](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20fat%20plane.png?raw=true)   |  Enemy Plane 5    |        |            |
 ![Enemy plane 6](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Mid-size%20plane.png?raw=true)  |  Enemy Plane 6    |        |            |
-![Enemy plane 1](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Mid-size%20plane%202.png?raw=true)   |  Enemy Plane 7    |        |            |
-![Enemy plane 1](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane.png?raw=true)   |  Enemy Plane 8    |        |            |
-![Enemy plane 1](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane%202.png?raw=true)  |  Enemy plane 9    |        |            |
-![Enemy plane 1](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane%203.png?raw=true)  |  Enemy plane 10    |        |            |
-![Enemy plane 1](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane%204.png?raw=true)   |  Enemy plane 11    |        |            |
-![Enemy plane 1](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/red%20fat%20plane.png?raw=true)   |  Enemy plane 12    |        |            |
+![Enemy plane 7](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Mid-size%20plane%202.png?raw=true)   |  Enemy Plane 7    |        |            |
+![Enemy plane 8](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane.png?raw=true)   |  Enemy Plane 8    |        |            |
+![Enemy plane 9](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane%202.png?raw=true)  |  Enemy plane 9    |        |            |
+![Enemy plane 10](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane%203.png?raw=true)  |  Enemy plane 10    |        |            |
+![Enemy plane 11](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane%204.png?raw=true)   |  Enemy plane 11    |        |            |
+![Enemy plane 12](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/red%20fat%20plane.png?raw=true)   |  Enemy plane 12    |        |            |
+![Enemy ship](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/Ship.png?raw=true)   |  Enemy ship    |        |            |
 
 ## Stage 1
 At the beginning of the game, the Super Ace is being bombed in a U.S. airship. As enemies bomb the airship, the player pilots the Super Ace as it takes flight to avoid crashing. With the Super Ace they can make use of the standard shotgun weapon to destroy the enemy plains and the three enemy ships that wait below, when the biggest enemy (Tone) is defeated stage 1 will be completed. At the end of the stage you recive a bonus and your energy gets charged.
