@@ -8,7 +8,11 @@ https://www.retrogames.cz/play_027-NES.php
 
 https://en.wikipedia.org/wiki/1943:_The_Battle_of_Midway
 
+https://capcom.fandom.com/es/wiki/1943:_The_Battle_of_Midway
+
 3.Design
+
+https://www.arcadeclassics.net/80s-game-videos/1943-battle-of-midway
 
 4.UI
 
