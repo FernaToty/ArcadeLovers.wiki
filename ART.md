@@ -161,9 +161,11 @@ The art of the game is defined by the art used in each level, an art that has to
 
 Before starting analaizing the level, it must be said that, generally, the contrast between the background, which could be considered the sea, and the foreground sprites it's well achieved either by the difference in luminosity or saturation and by the difference in colors.
 
-It is true that many of the levels of the game should have been analyzed, but this game has an interesting and an important thing to take into account. The levels are always located in the same place, this space is over the Pacific Ocean. This characteristic makes it much easier to analyze the art of the levels since it is always the same one. The only difference between levels are the foregrounds that change their position, their generation form and the time it takes to appear on the screen.
+It is true that many of the levels of the game should have been analyzed, but this game has an interesting and an important thing to take into account. The levels are always located in the same place, this space is over the Pacific Ocean. This characteristic makes it much easier to analyze the art of the levels since it is always the same one. The only difference between levels are the foregrounds that change their position, their generation form and the time it takes to appear on the screen. 
 
-Analysis of each level art and it’s tileset ready to be used as a png.
+Finally, here you have the tileset used for creating the levels of the videogam: 
+
+Tilset
 
 
 ## Section Index
