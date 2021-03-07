@@ -115,7 +115,7 @@ What we can conclude from here is that all these drawings tried to follow a simi
 
 # Sprites
 
-Our Spritesheets are separated by Sequences, [Principal character](), [Enemies](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters), [Effects](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Effects), [UI(User Interface)](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/UI) and the [Stages](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Stages).
+Our Spritesheets are separated by Sequences, Principal character, Enemies, Effects, UI(User Interface) and the Stages.
 
 ### Sequences
 
