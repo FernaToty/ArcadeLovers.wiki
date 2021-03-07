@@ -157,7 +157,6 @@ Click here to see the sprites of the [Stages](https://github.com/FernaToty/Arcad
  
 # Level art
 
-Analysis of each level art and it’s tileset ready to be used as a png.
 
 
 
