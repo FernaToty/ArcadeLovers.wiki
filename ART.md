@@ -1,26 +1,26 @@
 # Section Content
 
-1. [Mood analysis and Concept Art]()
+1. [Mood analysis and Concept Art](https://github.com/FernaToty/ArcadeLovers/wiki/Art#mood-analysis)
 
-   * [Covers]()
+   * [Covers](https://github.com/FernaToty/ArcadeLovers/wiki/Art#covers)
 
-   * [Game Manual]()
+   * [Game Manual](https://github.com/FernaToty/ArcadeLovers/wiki/Art#game-manuals)
 
-   * [Art Work]()
+   * [Art Work](https://github.com/FernaToty/ArcadeLovers/wiki/Art#art-work)
 
-2. [Sprites]()
+2. [Sprites](https://github.com/FernaToty/ArcadeLovers/wiki/Art#sprites)
 
-   * [Sequences]()
+   * [Sequences](https://github.com/FernaToty/ArcadeLovers/wiki/Art#sequences)
 
-   * [Principal / Enemies Characters]()
+   * [Principal / Enemies Characters](https://github.com/FernaToty/ArcadeLovers/wiki/Art#principal--enemies-characters)
 
-   * [Effects]()
+   * [Effects](https://github.com/FernaToty/ArcadeLovers/wiki/Art#effects)
 
-   * [UI (User Interface)]()
+   * [UI (User Interface)](https://github.com/FernaToty/ArcadeLovers/wiki/Art#uiuser-interface)
 
-   * [Stages]()
+   * [Stages](https://github.com/FernaToty/ArcadeLovers/wiki/Art#stages)
 	
-3. [Level Art]()
+3. [Level Art](https://github.com/FernaToty/ArcadeLovers/wiki/Art#level-art)
 
 # Mood analysis
 
