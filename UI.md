@@ -12,10 +12,6 @@ There are other different screens UIs such as highscores and scene changes like 
 ![title screen](https://www.oldgames.sk/images/assets/nes/1943-the-battle-of-midway/scrTitle.png)
 ![intro screen](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/UI/game%20intro%20story.png?raw=true)
 ![pts upgrader](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/UI/game%20pts%20upgrader.png?raw=true)
-![scrn gmeplay](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/UI/screen%20gamplay.png?raw=true)
-![Highscr scrn](https://tcrf.net/images/2/2d/1943ArcTitle.png)
-![msion cmplte](https://www.arcade-museum.com/images/118/118124162710.png)
-
 
 Some stages are divided into two parts, high and low and the player has to shoot down at least a 70% of them from the high part, otherwise it will appear a message indicating that the approximation has failed and the mission will be aborted, thus the player will have to return from the start of this level.
 The same menu will appear if the player has not defeated the boss of the stage,  and the player will return to the start again.
@@ -23,6 +19,10 @@ The same menu will appear if the player has not defeated the boss of the stage, 
 After completing each level, the player will see a screen with the percentage of enemies shot down and an animation. After this menu, the player will see a screen with the number of the level cleared, bonus scores, new maximum energy, the energy refilled and the final addition of score for each 'R' that has not been used.
 
 If the player dies the leaderboard menu appears after, and shows the high scores stored in that machine, if the player has beaten a score, they can put 3 characters to identify them and the score will be stored.
+
+![scrn gmeplay](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/UI/screen%20gamplay.png?raw=true)
+![Highscr scrn](https://tcrf.net/images/2/2d/1943ArcTitle.png)
+![msion cmplte](https://www.arcade-museum.com/images/118/118124162710.png)
 
 # HUD Analysis
 
