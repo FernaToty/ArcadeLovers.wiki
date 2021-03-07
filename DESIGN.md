@@ -43,9 +43,6 @@ Image | Name | Points | Hit points | Info
 ![superace](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/super%20ace.png?raw=true)|Super Ace|        |             
 ![Enemy plane 1](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20plane.png?raw=true) |Enemy Plane 1|        |       |
 ![Enemy plane 2](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20plane%202.png?raw=true) |Enemy Plane 2    |        |            |
-![Enemy plane 3](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20plane%203.png?raw=true)    |  Enemy Plane 3    |        |            |
-![Enemy plane 4](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20plane%204.png?raw=true)  |  Enemy Plane 4    |        |            |
-![Enemy plane 5](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20fat%20plane.png?raw=true)   |  Enemy Plane 5    |        |            |
 ![Enemy plane 6](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Mid-size%20plane.png?raw=true)  |  Enemy Plane 6    |        |            |
 ![Enemy plane 7](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Mid-size%20plane%202.png?raw=true)   |  Enemy Plane 7    |        |            |
 ![Enemy plane 8](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane.png?raw=true)   |  Enemy Plane 8    |        |            |
