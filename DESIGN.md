@@ -154,7 +154,7 @@ By destroying formations of red ships, a POW icon is dropped, which refills a li
 
 # Mechanics
 
-When talking about the mechanics of the 1943: Battle of Midway, the game lets the Super Ace to move in all directons, left, right, up, down and diagonal, through the screen in order to dodge all the possible enemy bullets in all directions. The Super Ace, can fire the weapons and is able to do loop maneuvers and do special lightning attacks. The enemy planes appear in the scene from the upper part of the scene and from the sides, and depending on the enemy type of plane they have different movements.
+When talking about the mechanics of the 1943: Battle of Midway, the game lets the Super Ace to move in all directons, left, right, up, down and diagonal, through the screen in order to dodge all the possible enemy bullets in all directions. The Super Ace, can fire the weapons and is able to do loop maneuvers and do special lightning attacks. The enemy planes appear in the scene from the upper part of the scene and from the sides, and depending on the enemy type of plane they have different movements. There is the "POW" item, that it will be appearing during the battle, wich boosts the Super Ace, and every time you shoot the "POW" item, it will be changing between the "shotgun" powerup which destroys enemy bullets, the "3-way-shot" wich lets the Super Ace shot in 3 different directions, the "automatic fire", wich lets the Super Ace shoot 8 times while the button is pressed, and the "super-shell" wich shoots continously while the button is pressed and doubles the damage of normal bullets.
 
 # Controls
 
