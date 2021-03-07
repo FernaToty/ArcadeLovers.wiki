@@ -145,7 +145,7 @@ Click here to see the sprites of the [Effects](https://github.com/FernaToty/Arca
 
 ### UI(User Interface) 
 
-In the UI we can find all the sprites that shape the interface of the game, basically here we have all the sprites that compose the HUD from the main game. The text used for the all game, the [letters and numbers of the high score](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/art/Sprites/UI/Text.png) and the [life bar](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/art/Sprites/UI/Life%20bar.png). 
+In the UI we can find all the sprites that shape the interface of the game, basically here we have all the sprites that compose the HUD from the main game. The text used for the all game, the [letters and numbers of the high score](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/art/Sprites/UI/Text.png) and the [life bar](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/art/Sprites/UI/life%20bars%20sprite%20sheet.png?raw=true). 
 
 Click here to see the sprites of [UI](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/UI). 
 
