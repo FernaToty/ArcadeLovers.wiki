@@ -19,7 +19,9 @@ There are other different screens UIs such as highscores and scene changes like 
 
 Some stages are divided into two parts, high and low and the player has to shoot down at least a 70% of them from the high part, otherwise it will appear a message indicating that the approximation has failed and the mission will be aborted, thus the player will have to return from the start of this level.
 The same menu will appear if the player has not defeated the boss of the stage,  and the player will return to the start again.
+
 After completing each level, the player will see a screen with the percentage of enemies shot down and an animation. After this menu, the player will see a screen with the number of the level cleared, bonus scores, new maximum energy, the energy refilled and the final addition of score for each 'R' that has not been used.
+
 If the player dies the leaderboard menu appears after, and shows the high scores stored in that machine, if the player has beaten a score, they can put 3 characters to identify them and the score will be stored.
 
 # HUD Analysis
