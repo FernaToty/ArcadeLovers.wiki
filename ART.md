@@ -185,7 +185,9 @@ Example 5:
 
 ![Example 5](https://user-images.githubusercontent.com/73245381/110254720-9662af00-7f90-11eb-9428-36c8554f8367.png)
 
-Finally, here you have the tileset used for creating the levels of the videogam: [Tilset](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Stages)
+Finally, here you have the tileset used for creating the levels of the videogam: 
+
+[Tilset](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Stages)
 
 
 ## Section Index
