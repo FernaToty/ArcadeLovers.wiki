@@ -125,7 +125,7 @@ Click here to see the sprites of the [Sequences](https://github.com/FernaToty/Ar
 
 ### Principal / Enemies Characters
 
-In the Principal & Enemies we can find all the sprites from the [planes](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes), [ships](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes) and every interactive character of the game; our brave and [principal character](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Principal%20-%20Enemy%20Characters/Principal%20Character) with his characteristic yellow plane, the different enemy ships and the enemy planes with their different variants. 
+In the Principal & Enemies we can find all the sprites from the [planes](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes), [ships](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Ships) and every interactive character of the game; our brave and [principal character](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Principal%20-%20Enemy%20Characters/Principal%20Character) with his characteristic yellow plane, the different enemy ships and the enemy planes with their different variants. 
 
 Click here to see the sprites of the [Characters](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Principal%20-%20Enemy%20Characters). 
 
