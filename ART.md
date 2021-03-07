@@ -93,7 +93,7 @@ Manual 4:
 
 Manual 5:
 
-![Manual 5](https://user-images.githubusercontent.com/73245381/110228313-6c61ac00-7f00-11eb-823f-4f2136083ad1.png)
+![Manual 5](https://user-images.githubusercontent.com/73245381/110228340-a59a1c00-7f00-11eb-9cea-fa4b564ec0a3.png)
 
 ## Art Work: 
 
