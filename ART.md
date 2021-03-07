@@ -137,7 +137,7 @@ This folder has been divided in 4 different types of effects. All depending on t
 
 * [Explosions](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Effects/Explosions)
 
-* [Map Effects](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Effects/Explosions)
+* [Map Effects](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Effects/Map%20Effects)
 
 * [Power Ups](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Effects/Power%20Ups)
 
