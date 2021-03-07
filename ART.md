@@ -26,7 +26,7 @@
 
 1943 The Battle of Midway is a pixel art game. His art reproduces a retro view of the air-sea battle that took place in the Midway Island in June of 1942. Despite the graphics and the technique used, we can say that the game tries to transmit the maximum realism to transfer you to the scene that was lived in that June of 1942. Moreover, the use of this technique can be seen during the all game, the way that the game was made lets you see this art in the airplanes, the islands, the projectiles, the animations, the power ups, the ships, the turrets and also in the background sea.  
 
-It is important to know that pixel art games are not considered retro games even though this technique does makes it look like they are. 
+It is important to know that pixel art games are not considered retro games even though this technique does makes them look like they are. 
 
 Despite it seems easy to create art and design models with the pixel art style, in the reality it is not, in this game style every bit counts, every single block where you decide to put it and the exact size it is can drastically change the quality of the finish sprite, not only that but most modern audiences are used to much higher quality images than these so trying to recreate models, objects and animations with just a couple amount of pixels it would not be something available to everyone nowadays.
 
