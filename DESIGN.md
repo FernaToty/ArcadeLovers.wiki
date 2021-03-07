@@ -36,8 +36,8 @@ The goal is to attack the Japanese air fleet that bombed the American aircraft c
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
 ![superace](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/super%20ace.png?raw=true)|Super Ace|        |             
-  |Enemy Plane 1|        |       |
-  |Enemy Plane 2    |        |            |
+ . |Enemy Plane 1|        |       |
+ . |Enemy Plane 2    |        |            |
 ![]( https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20plane%203.png?raw=true)    |  Enemy Plane 3    |        |            |
    ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20plane%204.png?raw=true)  |  Enemy Plane 4    |        |            |
   ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20plane%205.png?raw=true)   |  Enemy Plane 5    |        |            |
