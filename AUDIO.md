@@ -1,6 +1,6 @@
 # Music
 
-1. [Title Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Title.ogg)
+1. ![Title Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Title.ogg)
 [Title Screen](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/TitleScreen.png)
 2. [Air Battle Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Air%20Battle%20Theme%201.ogg)
 [Air Battle Scene](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Air%20Battle%20Theme%201.png)
