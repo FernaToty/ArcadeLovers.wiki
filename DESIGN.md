@@ -338,9 +338,11 @@ By destroying formations of red ships, a POW icon is dropped, which refills a li
 
 # Mechanics
 
+When talking about the mechanics of the 1943: Battle of Midway, the game lets the Super Ace to move in all directons, left, right, up, down and diagonal, through the screen in order to dodge all the possible enemy bullets in all directions. The Super Ace, can fire the weapons and is able to do loop maneuvers and do special lightning attacks. The enemy planes appear in the scene from the upper part of the scene and from the sides, and depending on the enemy type of plane they have different movements.
+
 # Controls
 
-The players pilot a P-38 Lightning. Controls are quite simple because it's played in an arcade box, there is a joystick and a button for each player. Button 1 fires main weapons, and button 2 performs two special actions that are : a loop maneuver like in 1942, or one of three special lightning attacks in exchange for some of the player's fuel. The joystick ables you to move right, up, left and down and diagonal in order to trough all screen directon. 
+The players pilot a P-38 Lightning. Controls are quite simple because it's played in an arcade box, there is a joystick and a button for each player. Button 1 fires main weapons, and button 2 performs two special actions that are : a loop maneuver like in 1942, or one of three special lightning attacks in exchange for some of the player's fuel. The joystick ables you to move right, up, left and down and diagonal in order to trhough all screen directon. 
 
 ![](https://www.vintagearcade.net/wp-content/uploads/2015/02/1943-battle-of-midway-cabinet.jpg)
 
