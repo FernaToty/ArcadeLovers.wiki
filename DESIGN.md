@@ -52,7 +52,7 @@ Image | Name | Points | Hit points | Info
 ## Stage 1
 At the beginning of the game, the Super Ace is being bombed in a U.S. airship. As enemies bomb the airship, the player pilots the Super Ace as it takes flight to avoid crashing. With the Super Ace they can make use of the standard shotgun weapon to destroy the enemy plains and the three enemy ships that wait below, when the biggest enemy (Tone) is defeated stage 1 will be completed. At the end of the stage you recive a bonus and your energy gets charged.
 
-![Tone]()
+![Tone](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/bosses/tone.png?raw=true)
 
 
 ## Stage 2
