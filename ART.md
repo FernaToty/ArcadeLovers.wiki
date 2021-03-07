@@ -163,6 +163,18 @@ Before starting analaizing the level, it must be said that, generally, the contr
 
 It is true that many of the levels of the game should have been analyzed, but this game has an interesting and an important thing to take into account. The levels are always located in the same place, this space is over the Pacific Ocean. This characteristic makes it much easier to analyze the art of the levels since it is always the same one. The only difference between levels are the foregrounds that change their position, their generation form and the time it takes to appear on the screen. 
 
+Here you have some examples of different situated foregrounds, with the same background:
+
+Example 1: 
+
+Example 2: 
+
+Example 3: 
+
+Example 4: 
+
+Example 5:
+
 Finally, here you have the tileset used for creating the levels of the videogam: 
 
 Tilset
