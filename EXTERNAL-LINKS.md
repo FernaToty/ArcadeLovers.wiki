@@ -4,11 +4,21 @@ Here are the web pages that we used to get the information:
 
 2.General Analysis
 
+https://www.retrogames.cz/play_027-NES.php
+
+https://en.wikipedia.org/wiki/1943:_The_Battle_of_Midway
+
 3.Design
 
 4.UI
 
+https://www.youtube.com/watch?v=AY0or-oHZwE
+
 5.Audio
+
+https://www.sounds-resource.com/genesis_32x_scd/mercs/sound/113/
+
+https://vgmrips.net/packs/pack/mercs-cp-system
 
 6.Art
 
