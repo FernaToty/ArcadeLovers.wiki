@@ -33,6 +33,21 @@ The game is set in the Pacific theater of World War II, off the coast of the Mid
 # Analysis of every level
 
 The goal is to attack the Japanese air fleet that bombed the American aircraft carrier. There are a total of 16 different stages to play with the final objective to destroy the Japanese battleship Yamato. 11 of these stages consist on an air-to-sea battle(with a huge battleship or an aircraft carrier as the stage boss), while 5 levels consist of an all-aerial battle against a squadron of Japanese bombers with a mother bomber at the end.
+Image | Name | Points | Hit points | Info 
+------|------|--------|------------|------
+.     |   Tone   |        |            |
+.     |   Enemy Plane 1   |        |            |
+.     |  Enemy Plane 2    |        |            |
+.     |  Enemy Plane 3    |        |            |
+.     |  Enemy Plane 4    |        |            |
+.     |  Enemy Plane 5    |        |            |
+.     |  Enemy Plane 6    |        |            |
+.     |  Enemy Plane 7    |        |            |
+.     |  Enemy Plane 8    |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
 
 ## Stage 1
 At the beginning of the game, the Super Ace is being bombed in a U.S. airship. As enemies bomb the airship, the player pilots the Super Ace as it takes flight to avoid crashing. With the Super Ace they can make use of the standard shotgun weapon to destroy the enemy plains and the three enemy ships that wait below, when the biggest enemy (Tone) is defeated stage 1 will be completed. At the end of the stage you recive a bonus and your energy gets charged.
@@ -48,12 +63,20 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
 
 ## Stage 2
 Stage 2 the Super Ace must shoot boats, planes and an aircraft carrier. The special fruit icon can be collected at the beginning of the bigest enemy (Kaga). It is strategically located in the middle of the first two boats that the player will encounter. When the aircraft carrier has been disabled, no more fighter jets will be released and the player can move onto the next stage. At the end of the stage you recive a bonus and your energy gets charged.
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
+.     |   Kaga   |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -71,6 +94,10 @@ Stage 3 is a boss level that rewards players with a larger energy gauge and bonu
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
+.     |    Ayako  |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -87,6 +114,10 @@ Stage 4 the super Ace has to shoot bigger and smaller planes, and boats that com
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
+.     |   Fuso   |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -102,6 +133,10 @@ Stage 5 the super Ace has to shoot bigger and smaller planes, and boats that com
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
+.     |  Akagi    |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -117,6 +152,10 @@ Stage 6 is an all-aerial battle against a squadron of Japanese bombers (Daihiryu
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
+.     |    Daihiryu  |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -132,6 +171,7 @@ Stage 7 the super Ace has to shoot bigger and smaller planes, and boats that com
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
+.     |   Ise   |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -139,7 +179,9 @@ Image | Name | Points | Hit points | Info
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
-
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
 
 ## Stage 8 
 Stage 8 the super Ace has to shoot bigger and smaller planes, and boats that come for all different directions. You will be able to collect much modifiers. Finally you'll have to battle the biggest boat (Hiryu), while you are attacking, there are little planes attacking at the same time. When you beat him, the level will be completed. At the end of the stage you recive a bonus and your energy gets charged.
@@ -147,6 +189,10 @@ Stage 8 the super Ace has to shoot bigger and smaller planes, and boats that com
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
+.     |    Hiryu  |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -162,6 +208,10 @@ Stage 9 is a boss level that rewards players with a larger energy gauge and bonu
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
+.     |   Ayako   |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -176,6 +226,10 @@ Stage 10 the super Ace has to shoot bigger and smaller planes, and boats that co
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
+.     |   Mutsu   |        |            |
+.     |      |        |            |
+.     |      |        |            |
+.     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -191,7 +245,7 @@ Stage 11 is an all-aerial battle against a squadron of Japanese bombers (Daihiry
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
-.     |      |        |            |
+.     |  Daihiryu    |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -206,7 +260,7 @@ Stage 12 the super Ace has to shoot bigger and smaller planes, and boats that co
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
-.     |      |        |            |
+.     |  Yamashiro    |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -221,7 +275,7 @@ Stage 13 the super Ace has to shoot bigger and smaller planes, and boats that co
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
-.     |      |        |            |
+.     |    Soryu  |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -236,7 +290,7 @@ Stage 14 is a boss level that rewards players with a larger energy gauge and bon
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
-.     |      |        |            |
+.     |  Ayako    |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -251,7 +305,7 @@ Stage 15 the super Ace has to shoot bigger and smaller planes, and boats that co
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
-.     |      |        |            |
+.     |  Nagato    |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
@@ -266,8 +320,8 @@ simultaneously. When you defeat Yamato, you complete the game, and it tells you 
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
-.     |      |        |            |
-.     |      |        |            |
+.     |  Yamato    |        |            |
+.     |  Daihiryu    |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
