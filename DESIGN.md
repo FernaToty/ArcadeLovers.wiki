@@ -36,19 +36,23 @@ The goal is to attack the Japanese air fleet that bombed the American aircraft c
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
 ![superace](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/super%20ace.png?raw=true)|Super Ace|        |            |
- https://raw.githubusercontent.com/FernaToty/ArcadeLovers/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20fat%20plane.png  |   Enemy Plane 1   |        |            |
-.![](https://raw.githubusercontent.com/FernaToty/ArcadeLovers/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20fat%20plane.png)     |  Enemy Plane 2    |        |            |
-.     |  Enemy Plane 3    |        |            |
-.     |  Enemy Plane 4    |        |            |
-.     |  Enemy Plane 5    |        |            |
-.     |  Enemy Plane 6    |        |            |
-.     |  Enemy Plane 7    |        |            |
-.     |  Enemy Plane 8    |        |            |
-.     |  Enemy plane 9    |        |            |
-.     |  Enemy plane 10    |        |            |
-.     |  Enemy plane 11    |        |            |
-.     |  Enemy plane 12    |        |            |
-
+ ![](https://raw.githubusercontent.com/FernaToty/ArcadeLovers/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20fat%20plane.png) |   Enemy Plane 1   |        |            |
+  ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20plane%202.png?raw=true) |  Enemy Plane 2    |        |            |
+ https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20plane%203.png?raw=true    |  Enemy Plane 3    |        |            |
+   https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20plane%204.png?raw=true  |  Enemy Plane 4    |        |            |
+  ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20plane%205.png?raw=true)   |  Enemy Plane 5    |        |            |
+   ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20plane%206.png?raw=true)  |  Enemy Plane 6    |        |            |
+  ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20plane.png?raw=true)   |  Enemy Plane 7    |        |            |
+  https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Big%20green%20plane.png?raw=true   |  Enemy Plane 8    |        |            |
+  https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Brown%20fat%20plane.png?raw=true   |  Enemy plane 9    |        |            |
+   ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Brown%20-%20Red%20plane.png?raw=true)  |  Enemy plane 10    |        |            |
+  ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Red%20plane%202.png?raw=true)   |  Enemy plane 11    |        |            |
+  ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Red%20plane%203.png?raw=true)   |  Enemy plane 12    |        |            |
+  ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Red%20plane%204.png?raw=true)   |      |        |            |
+  ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Red%20plane%205.png?raw=true)   |      |        |            |
+ ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Red%20plane%206.png?raw=true)    |      |        |            |
+  ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Mid-size%20plane%202.png?raw=true)  |      |        |            |
+   ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Mid-size%20plane.png?raw=true)  |      |        |            |
 ## Stage 1
 At the beginning of the game, the Super Ace is being bombed in a U.S. airship. As enemies bomb the airship, the player pilots the Super Ace as it takes flight to avoid crashing. With the Super Ace they can make use of the standard shotgun weapon to destroy the enemy plains and the three enemy ships that wait below, when the biggest enemy (Tone) is defeated stage 1 will be completed. At the end of the stage you recive a bonus and your energy gets charged.
 
