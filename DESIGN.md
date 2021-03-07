@@ -55,18 +55,8 @@ At the beginning of the game, the Super Ace is being bombed in a U.S. airship. A
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
 .     |   Tone   |        |            |
-.     |      |        |            |
-.     |      |        |            |
-.     |      |        |            |
-.     |      |        |            |
-.     |      |        |            |
-.     |      |        |            |
-.     |      |        |            |
-.     |      |        |            |
-.     |      |        |            |
-.     |      |        |            |
-.     |      |        |            |
-.     |      |        |            |
+
+
 
 ## Stage 2
 Stage 2 the Super Ace must shoot boats, planes and an aircraft carrier. The special fruit icon can be collected at the beginning of the bigest enemy (Kaga). It is strategically located in the middle of the first two boats that the player will encounter. When the aircraft carrier has been disabled, no more fighter jets will be released and the player can move onto the next stage. At the end of the stage you recive a bonus and your energy gets charged.
