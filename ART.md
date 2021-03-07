@@ -12,7 +12,8 @@
 
 · Sequences
 
-·  Principal / Enemies Characters and Implementations 
+·  Principal / Enemies Characters 
+· Effects 
 
 · UI (User Interface)
 
