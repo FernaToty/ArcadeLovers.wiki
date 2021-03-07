@@ -17,6 +17,11 @@ There are other different screens UIs such as highscores and scene changes like 
 ![msion cmplte](https://www.arcade-museum.com/images/118/118124162710.png)
 
 
+Some stages are divided into two parts, high and low and the player has to shoot down at least a 70% of them from the high part, otherwise it will appear a message indicating that the approximation has failed and the mission will be aborted, thus the player will have to return from the start of this level.
+The same menu will appear if the player has not defeated the boss of the stage,  and the player will return to the start again.
+After completing each level, the player will see a screen with the percentage of enemies shot down and an animation. After this menu, the player will see a screen with the number of the level cleared, bonus scores, new maximum energy, the energy refilled and the final addition of score for each 'R' that has not been used.
+If the player dies the leaderboard menu appears after, and shows the high scores stored in that machine, if the player has beaten a score, they can put 3 characters to identify them and the score will be stored.
+
 # HUD Analysis
 
 The gamplay UI is ordered in a understandable way, meaning that it can be intuitive On the top left there is the player current score, in the top middle there is the highscore and right bellow it there are some 'R' that represents the dodge that can be used while playing. At the bottom of the screen we can identify the life of the player where every level of its lives are diferenciated between three colors (yellow, orange and red), when the player's character has been touched many times for it to die, this bar is empties and the game asks to continue or store the score of the player by asking three characters to store it into the machine. Under the life bar there is the power-up bar that represents the power-up that has been collected recently and next to it there is the countdown of its usability.
