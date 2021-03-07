@@ -41,7 +41,7 @@
 
 # FX
 
-All the FX of the first level of 1943 game:
+Principal FX of the first level of 1943 game:
 
 
 - [Shoot](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/Shoot.wav)
@@ -55,29 +55,29 @@ All the FX of the first level of 1943 game:
 
 
 More 1943 FX:
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00007.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00008.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00009.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00011.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00012.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00013.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00014.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00015.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00016.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00017.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00018.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00019.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00020.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00021.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00022.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00023.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00024.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00025.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00026.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00028.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00029.wav)
-- [FX](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00030.wav)
-- [Shoot](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/Shoot.wav)
+- [Sound FX 1943 (1)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00007.wav)
+- [Sound FX 1943 (2)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00008.wav)
+- [Sound FX 1943 (3)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00009.wav)
+- [Sound FX 1943 (4)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00011.wav)
+- [Sound FX 1943 (5)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00012.wav)
+- [Sound FX 1943 (6)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00013.wav)
+- [Sound FX 1943 (7)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00014.wav)
+- [Sound FX 1943 (8)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00015.wav)
+- [Sound FX 1943 (9)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00016.wav)
+- [Sound FX 1943 (10)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00017.wav)
+- [Sound FX 1943 (11)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00018.wav)
+- [Sound FX 1943 (12)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00019.wav)
+- [Sound FX 1943 (13)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00020.wav)
+- [Sound FX 1943 (14)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00021.wav)
+- [Sound FX 1943 (15)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00022.wav)
+- [Sound FX 1943 (16)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00023.wav)
+- [Sound FX 1943 (17)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00024.wav)
+- [Sound FX 1943 (18)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00025.wav)
+- [Sound FX 1943 (19)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00026.wav)
+- [Sound FX 1943 (20)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00028.wav)
+- [Sound FX 1943 (21)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00029.wav)
+- [Sound FX 1943 (22)](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00030.wav)
+
 
 
 
