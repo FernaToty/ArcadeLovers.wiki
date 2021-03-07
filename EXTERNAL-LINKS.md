@@ -1,6 +1,5 @@
 Here are the web pages that we used to get the information: 
 
-1.Home
 
 2.General Analysis
 
