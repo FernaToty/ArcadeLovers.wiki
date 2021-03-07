@@ -167,13 +167,23 @@ Here you have some examples of different situated foregrounds, with the same bac
 
 Example 1: 
 
+![Example 1](https://user-images.githubusercontent.com/73245381/110254673-5ef40280-7f90-11eb-93ef-6d48c811d637.png)
+
 Example 2: 
+
+![Example 2](https://user-images.githubusercontent.com/73245381/110254687-6d421e80-7f90-11eb-8069-57cb929f8942.png)
 
 Example 3: 
 
+![Example 3](https://user-images.githubusercontent.com/73245381/110254693-7501c300-7f90-11eb-8281-1397d6c173b5.png)
+
 Example 4: 
 
+![Example 4](https://user-images.githubusercontent.com/73245381/110254703-8054ee80-7f90-11eb-8907-ae6b470752f9.png)
+
 Example 5:
+
+![Example 5](https://user-images.githubusercontent.com/73245381/110254720-9662af00-7f90-11eb-9428-36c8554f8367.png)
 
 Finally, here you have the tileset used for creating the levels of the videogam: 
 
