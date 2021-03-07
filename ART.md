@@ -190,7 +190,7 @@ Finally, here you have the tileset used for creating the levels of the videogam:
 [Tilset](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Stages)
 
 
-## Section Index
+## Sections Index
 
 1. [Home](https://github.com/FernaToty/ArcadeLovers/wiki)
 2. [Game Analysis](https://github.com/FernaToty/ArcadeLovers/wiki/General-Analysis)
@@ -198,3 +198,4 @@ Finally, here you have the tileset used for creating the levels of the videogam:
 4. [UI](https://github.com/FernaToty/ArcadeLovers/wiki/UI)
 5. [Audio](https://github.com/FernaToty/ArcadeLovers/wiki/Audio)
 6. [Art](https://github.com/FernaToty/ArcadeLovers/wiki/Art)
+7. [External links](https://github.com/FernaToty/ArcadeLovers/wiki/External-links)
