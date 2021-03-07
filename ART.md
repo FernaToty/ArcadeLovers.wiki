@@ -28,13 +28,25 @@ It is important to know that pixel art games are not considered retro games even
 
 Despite it seems easy to create art and design models with the pixel art style, in the reality it is not, in this game style every bit counts, every single block where you decide to put it and the exact size it is can drastically change the quality of the finish sprite, not only that but most modern audiences are used to much higher quality images than these so trying to recreate models, objects and animations with just a couple amount of pixels it would not be something available to everyone nowadays.
 
+Finally, we could not find art concepts for the game, so we decided to add a section of drawings and art that were made in some campaigns for the game itself. This drawings and different arts were implemented in the manuals of the own game.
+
 ## Covers
 
 In the next images we can see some different covers of the game, those ones are the different designs and art styles that some of the consoles of the 90's used to represent the videogame itself. 
 
 Here we can a lot of variety since the game was a great success. 
 
-For the Atari ST, which had repercussion in France, Germany, Italy and United Kingdom we have:
+For the Atari ST, which had repercussion in France, Germany, Italy and United Kingdom we have the following ones:
+· Front Cover: 
+
+
+
+
+
+· Back Cover:
+
+For the NES, in the United States we have the following ones:
+
 · Front Cover: 
 
 
@@ -46,13 +58,37 @@ For the Atari ST, which had repercussion in France, Germany, Italy and United Ki
 
 
 
+· Media: 
+
+
+For the NES, in Japan we have the following one:
+
+
+· Media: 
+
+Of course there were some other consoles that commercialized the game, but this 3 examples were the ones with the most differences in the front and back covers, and also in the media. 
+
+It is curious that we can observe 3 different styles of covers traing to express the same thing. 
+
+## Game Manuals and Posters
+
+As we could not find concept art of the game we decided to create a section for the Manuals of the game, the ones that were used duyring the marketing campaigns. It should be noted that there was one problem on some of this Manuals. The problem that soome of them were in Japanese, so we couldn't understand anything (beyond the rare translations of various translators). But one interesting thing that we have seen here is that there are some drawings that could be perfectly part of the Conceptual Art of the game development process. Let's see them:
+
+## Art Work: 
+
+Finally we created a section dedicated to that art of the game that was not from the covers and manuals of the game. Here we can find a magazine cover announcing the videogame: 
+
+
+And on the other hand pictures of some posters that were created at that time:
 
 
 
 
 
+What we can conclude from here is that all these drawings tried to follow a similar typology, but with differences between them and their styles.
 
- the Neo-Geo CD console. One of them is japanese and the other one should be the cover for the USA and Europe versions. In both we can see how should be in the reality a ship as the one in the game
+Starting by the front page, we can see an image like the cover of the game, and in the next page, a space drawing with some asteroids.
+
 analysis of the game art mood (humoristic, sci-fi, …) along with concept art.
 
 # Sprites
