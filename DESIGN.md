@@ -46,8 +46,8 @@ Image | Name | Points | Hit points | Info
 ![Enemy plane 6](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Mid-size%20plane.png?raw=true)  |  Enemy Plane 6    |        |            |
 ![Enemy plane 7](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Mid-size%20plane%202.png?raw=true)   |  Enemy Plane 7    |        |            |
 ![Enemy plane 8](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane.png?raw=true)   |  Enemy Plane 8    |        |            |
-![Enemy plane 9](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane%202.png?raw=true)  |  Enemy plane 9    |        |            |
-![Enemy plane 11](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane%204.png?raw=true)   |  Enemy plane 11    |        |            |
+![Enemy plane 9](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane%202.png?raw=true)  |  Enemy plane 9    |  1      |     100       |
+![Enemy plane 11](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane%204.png?raw=true)   |  Enemy plane 11    |    1    |      100      |
 ![Enemy ship](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/Ship.png?raw=true)   |  Enemy ship    |        |            |
 ![Tone](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/bosses/tone.png?raw=true)  | Tone(BOSS)     |        |            |
 
