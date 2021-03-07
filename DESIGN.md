@@ -41,8 +41,8 @@ At the beginning of the game, the Super Ace is being bombed in a U.S. airship. A
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
 ![superace](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/super%20ace.png?raw=true)|Super Ace|   -     |  - | The Super Ace is the character that you are controlling, and it's inspired in a legendary ace pilot who fought in the Pacific War          
-![Enemy plane 1](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20plane.png?raw=true) |Enemy Plane 1|    1    | 100      |
-![Enemy plane 2](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20plane%202.png?raw=true) |Enemy Plane 2    | 1       |      100      |
+![Enemy plane 1](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20plane.png?raw=true) |Enemy Plane 1|    1    | 100      | Basic enemy
+![Enemy plane 2](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20plane%202.png?raw=true) |Enemy Plane 2    | 1       |      100      | Really similar to the basic enemy but it has red spots on it
 ![Enemy plane 6](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Mid-size%20plane.png?raw=true)  |  Enemy Plane 6    | 32       |      6000      |
 ![Enemy plane 7](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Mid-size%20plane%202.png?raw=true)   |  Enemy Plane 7    |   6     |       100     |
 ![Enemy plane 8](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane.png?raw=true)   |  Enemy Plane 8    |  1      |      100      |
