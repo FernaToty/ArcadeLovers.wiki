@@ -12,6 +12,15 @@ https://capcom.fandom.com/es/wiki/1943:_The_Battle_of_Midway
 3.Design
 
 https://www.arcadeclassics.net/80s-game-videos/1943-battle-of-midway
+https://capcom.fandom.com/es/wiki/1943:_The_Battle_of_Midway
+https://en.wikipedia.org/wiki/1943:_The_Battle_of_Midway#Ports
+https://nineteenforty.fandom.com/wiki/1943:_The_Battle_of_Midway
+https://nineteenforty.fandom.com/wiki/Tone
+https://nineteenforty.fandom.com/wiki/Super_Ace
+https://strategywiki.org/wiki/1943:_The_Battle_of_Midway
+https://www.youtube.com/watch?v=AY0or-oHZwE
+https://www.youtube.com/watch?v=CsYD_lUn090
+
 
 4.UI
 
