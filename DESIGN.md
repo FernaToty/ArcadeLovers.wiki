@@ -35,7 +35,8 @@ The game is set in the Pacific theater of World War II, off the coast of the Mid
 The goal is to attack the Japanese air fleet that bombed the American aircraft carrier. There are a total of 16 different stages to play with the final objective to destroy the Japanese battleship Yamato. 11 of these stages consist on an air-to-sea battle(with a huge battleship or an aircraft carrier as the stage boss), while 5 levels consist of an all-aerial battle against a squadron of Japanese bombers with a mother bomber at the end.
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
-![superace](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/super%20ace.png?raw=true)|Super Ace|        |             ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20fat%20plane.png?raw=true)|   Enemy Plane 1   |        |            |
+![superace](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/super%20ace.png?raw=true)|Super Ace|        |             
+  |![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20fat%20plane.png?raw=true)|   Enemy Plane 1   |        |            |
   |  Enemy Plane 2    |        |            |
 ![]( https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20plane%203.png?raw=true)    |  Enemy Plane 3    |        |            |
    ![](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/Sprites/Sprites/Principal%20-%20Enemy%20Characters/Enemies%20Characters/Planes/Green%20plane%204.png?raw=true)  |  Enemy Plane 4    |        |            |
