@@ -1,42 +1,14 @@
 # Music
-
-1. [Title Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Title.ogg)
-
-
-![Title Screen](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/TitleScreen.png)
-
-
-2. [Air Battle Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Air%20Battle%20Theme%201.ogg)
-
-
-![Air Battle Scene](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Air%20Battle%20Theme%201.png)
-
-
-3. [Air Battle Boss](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Air%20Battle%20Boss.ogg)
-
-
-![Boss](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Boss%20Battle.png)
-
-
-4. [Danger Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Danger!.ogg)
-
-
-5. [Mission Clear Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Mission%20Clear.ogg)
-
-
-![Mission Clear Screen](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Mision%20Clear.png)
-
-
-6. [Mission Failed Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Mission%20Failed.ogg)
-
-
-7. [Game Over Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Game%20Over.ogg)
-
-
-![Game Over Screen](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Game%20over.jpg)
-
-
-8. [Ending Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Ending.ogg)
+music|screen where the audio plays
+-----|----------------------------
+1.[Title Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Title.ogg)|![Title Screen](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/TitleScreen.png?raw=true)
+2.[Air Battle Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Air%20Battle%20Theme%201.ogg)|![Air Battle Scene](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Air%20Battle%20Theme%201.png?raw=true)
+3.[Air Battle Boss](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Air%20Battle%20Boss.ogg)|![Boss](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Boss%20Battle.png?raw=true)
+4.[Danger Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Danger!.ogg)|
+5.[Mission Clear Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Mission%20Clear.ogg)|![Mission Clear Screen](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Mision%20Clear.png?raw=true)
+6.[Mission Failed Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Mission%20Failed.ogg)
+7.[Game Over Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Game%20Over.ogg)|![Game Over Screen](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Game%20over.png?raw=true)
+8.[Ending Theme](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/Ending.ogg)
 
 
 # FX
