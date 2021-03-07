@@ -91,6 +91,10 @@ Manual 4:
 
 ![Manual 4](https://user-images.githubusercontent.com/73245381/110226438-965ea280-7eef-11eb-86b8-429ea3d7c72c.png)
 
+Manual 5:
+
+![Manual 5](https://user-images.githubusercontent.com/73245381/110228313-6c61ac00-7f00-11eb-823f-4f2136083ad1.png)
+
 ## Art Work: 
 
 Finally we created a section dedicated to that art of the game that was not from the covers and manuals of the game. Here we can find a magazine cover announcing the videogame: 
