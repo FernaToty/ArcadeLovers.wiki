@@ -102,7 +102,7 @@ Stage 5 the super Ace has to shoot bigger and smaller planes, and boats that com
 
 Image | Name | Points | Hit points | Info 
 ------|------|--------|------------|------
-.   https://www.spriters-resource.com/download/100864/  |      |        |            |
+.   https://www.spriters-resource.com/resources/sheets/98/100864.png?updated=1512892740  |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
 .     |      |        |            |
