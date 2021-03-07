@@ -28,9 +28,9 @@
 
 It is important to know that pixel art games are not considered retro games even though this technique does makes them look like they are. 
 
-Despite it seems easy to create art and design models with the pixel art style, in the reality it is not, in this game style every bit counts, every single block where you decide to put it and the exact size it is can drastically change the quality of the finish sprite, not only that but most modern audiences are used to much higher quality images than these so trying to recreate models, objects and animations with just a couple amount of pixels it would not be something available to everyone nowadays.
+Despite it seems easy to create art and design models with the pixel art style, in the reality it is not, in this game style every bit counts, every single block where you decide to put it and the exact size of it can drastically change the quality of the finish sprite, not only that but most modern audiences are used to much higher quality images than these so trying to recreate models, objects and animations with just a couple amount of pixels it would not be something available to everyone nowadays.
 
-Finally, we could not find art concepts for the game, so we decided to add a section of drawings and art that were made in some campaigns for the game itself. This drawings and different arts were implemented in the manuals of the own game.
+Finally, we could not find art concepts for the game, so we decided to add a section of drawings and art that were made in some campaigns for the game itself. This drawings and different arts were implemented in the covers, manuals and advertisements of the own game.
 
 ## Covers
 
@@ -156,7 +156,6 @@ The stages folder is divided into the parts that compose the all stage.
 Click here to see the sprites of the [Stages](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/art/Sprites/Stages). 
  
 # Level art
-
 
 The art of the game is defined by the art used in each level, an art that has to be related to the narrative structure of the game in order to successfully express what the game is saying. For this reason is that we are going to see how both important sections have a logical connection between each other. Furthermore, we are going to see how the art is made in order to achieve a good implementation to represent the story that follows the same line during all the game.
 
