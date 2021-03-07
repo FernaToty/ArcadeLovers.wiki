@@ -39,6 +39,7 @@ In the next images we can see some different covers of the game, those ones are 
 Here we can a lot of variety since the game was a great success. 
 
 For the Atari ST, which had repercussion in France, Germany, Italy and United Kingdom we have the following ones:
+
 · Front Cover: 
 
 ![Front Cover 1](https://user-images.githubusercontent.com/73245381/110226727-e2aae200-7ef1-11eb-817d-d63c2e384008.png)
