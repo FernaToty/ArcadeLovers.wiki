@@ -2,23 +2,23 @@
 
 1. Mood analysis and Concept Art
 
-· Covers
+   * [Covers]()
 
-· Game Manual
+   * [Game Manual]()
 
-· Art Work
+   * [Art Work]()
 
 2. Sprites
 
-· Sequences
+   * [Sequences]()
 
-·  Principal / Enemies Characters 
+   * [Principal / Enemies Characters]()
 
-· Effects 
+   * [Effects]()
 
-· UI (User Interface)
+   * [UI (User Interface)]()
 
-· Stages 
+   * [Stages]()
 	
 3. Level Art
 
