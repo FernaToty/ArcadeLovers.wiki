@@ -43,13 +43,13 @@ Image | Name | Points | Hit points | Info
 ![superace](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/super%20ace.png?raw=true)|Super Ace|   -     |  - | The Super Ace is the character that you are controlling, and it's inspired in a legendary ace pilot who fought in the Pacific War          
 ![Enemy plane 1](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20plane.png?raw=true) |Enemy Plane 1|    1    | 100      | Basic enemy
 ![Enemy plane 2](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Green%20plane%202.png?raw=true) |Enemy Plane 2    | 1       |      100      | Really similar to the basic enemy but it has red spots on it
-![Enemy plane 6](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Mid-size%20plane.png?raw=true)  |  Enemy Plane 6    | 32       |      6000      |
-![Enemy plane 7](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Mid-size%20plane%202.png?raw=true)   |  Enemy Plane 7    |   6     |       100     |
+![Enemy plane 6](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Mid-size%20plane.png?raw=true)  |  Enemy Plane 6    | 32       |      6000      | It's like a miniboss that is able to shoot, and goes in the same directions as the Super Ace
+![Enemy plane 7](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Mid-size%20plane%202.png?raw=true)   |  Enemy Plane 7    |   6     |       100     |  It's like the basic enemy but much bigger and flies in the same directon as the Super Ace
 ![Enemy plane 8](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane.png?raw=true)   |  Enemy Plane 8    |  1      |      100      |
 ![Enemy plane 9](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane%202.png?raw=true)  |  Enemy plane 9    |  1      |     100       |
 ![Enemy plane 11](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/planes/Red%20plane%204.png?raw=true)   |  Enemy plane 11    |    1    |      100      |
-![Enemy ship](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/Ship.png?raw=true)   |  Enemy ship    |   3 per turret     | 100 per turret           |
-![Tone](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/bosses/tone.png?raw=true)  | Tone(BOSS)     |   -     |     26300       |
+![Enemy ship](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/Ship.png?raw=true)   |  Enemy ship    |   3 per turret     | 100 per turret           | It's a war ship that has 5 air turrets
+![Tone](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/design/bosses/tone.png?raw=true)  | Tone(BOSS)     |   -     |     26300       | Tone is the first boss of the game, it has a few guns lined vertically and four smaller ones on the bridge. Despite being a battleship in the game, Tone in real life was a Heavy crusier
 
 
 ## Stage 2
