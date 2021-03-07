@@ -40,6 +40,11 @@ https://www.sounds-resource.com/genesis_32x_scd/mercs/sound/113/
 
 https://vgmrips.net/packs/pack/mercs-cp-system
 
+https://www.youtube.com/watch?v=FSuv5BAkk4s&t=231s&ab_channel=Rubycored
+
+https://www.sounds-resource.com/nes/1943thebattleofmidway/sound/3597/
+
+
 6.Art
 
 http://www.hardcoregaming101.net/1943-the-battle-of-midway/
