@@ -141,7 +141,7 @@ This folder has been divided in 4 different types of effects. All depending on t
 
 * [Power Ups](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Effects/Power%20Ups)
 
-Click here to see the sprites of the Effects. 
+Click here to see the sprites of the [Effects](https://github.com/FernaToty/ArcadeLovers/tree/main/wiki%20resources/Sprites/Sprites/Effects). 
 
 ### UI(User Interface) 
 
