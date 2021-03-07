@@ -1,7 +1,7 @@
 Here are the web pages that we used to get the information: 
 
 
-2.General Analysis
+1.General Analysis
 
 https://www.retrogames.cz/play_027-NES.php
 
@@ -9,7 +9,7 @@ https://en.wikipedia.org/wiki/1943:_The_Battle_of_Midway
 
 https://capcom.fandom.com/es/wiki/1943:_The_Battle_of_Midway
 
-3.Design
+2.Design
 
 https://www.arcadeclassics.net/80s-game-videos/1943-battle-of-midway
 
@@ -30,11 +30,13 @@ https://www.youtube.com/watch?v=AY0or-oHZwE
 https://www.youtube.com/watch?v=CsYD_lUn090
 
 
-4.UI
+3.UI
 
 https://www.youtube.com/watch?v=AY0or-oHZwE
 
-5.Audio
+https://www.classicarcadecabinets.com/1943-battle-of-midway.html
+
+4.Audio
 
 https://www.sounds-resource.com/genesis_32x_scd/mercs/sound/113/
 
@@ -45,7 +47,7 @@ https://www.youtube.com/watch?v=FSuv5BAkk4s&t=231s&ab_channel=Rubycored
 https://www.sounds-resource.com/nes/1943thebattleofmidway/sound/3597/
 
 
-6.Art
+5.Art
 
 http://www.hardcoregaming101.net/1943-the-battle-of-midway/
 
