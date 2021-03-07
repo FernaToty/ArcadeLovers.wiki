@@ -70,20 +70,41 @@ Of course there were some other consoles that commercialized the game, but this 
 
 It is curious that we can observe 3 different styles of covers traing to express the same thing. 
 
-## Game Manuals and Posters
+## Game Manuals 
 
 As we could not find concept art of the game we decided to create a section for the Manuals of the game, the ones that were used duyring the marketing campaigns. It should be noted that there was one problem on some of this Manuals. The problem that soome of them were in Japanese, so we couldn't understand anything (beyond the rare translations of various translators). But one interesting thing that we have seen here is that there are some drawings that could be perfectly part of the Conceptual Art of the game development process. Let's see them:
+
+Manual 1:
+
+![Manual](https://user-images.githubusercontent.com/73245381/110226442-99f22980-7eef-11eb-834b-bf3c3d774d95.png)
+
+Manual 2:
+
+![Manual 2](https://user-images.githubusercontent.com/73245381/110226435-8f379480-7eef-11eb-93ee-b1995973868e.png)
+
+Manual 3:
+
+![Manual 3](https://user-images.githubusercontent.com/73245381/110226437-93fc4880-7eef-11eb-96c4-f1ff075399b7.png)
+
+Manual 4:
+
+![Manual 4](https://user-images.githubusercontent.com/73245381/110226438-965ea280-7eef-11eb-86b8-429ea3d7c72c.png)
 
 ## Art Work: 
 
 Finally we created a section dedicated to that art of the game that was not from the covers and manuals of the game. Here we can find a magazine cover announcing the videogame: 
 
+![Portada revista](https://user-images.githubusercontent.com/73245381/110226515-68c62900-7ef0-11eb-96ab-63ec7d1521f8.png)
 
-And on the other hand pictures of some posters that were created at that time:
+And on the other hand, pictures of some posters that were created at that time:
 
+Poster 1: 
 
+![Poster](https://user-images.githubusercontent.com/73245381/110226475-f35a5880-7eef-11eb-86c7-07a4a4235896.png)
 
+Poster 2:
 
+![poster 2](https://user-images.githubusercontent.com/73245381/110226473-f2292b80-7eef-11eb-8f9d-65c0cc45f6d5.png)
 
 What we can conclude from here is that all these drawings tried to follow a similar typology, but with differences between them and their styles.
 
