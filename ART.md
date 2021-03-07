@@ -39,32 +39,31 @@ Here we can a lot of variety since the game was a great success.
 For the Atari ST, which had repercussion in France, Germany, Italy and United Kingdom we have the following ones:
 · Front Cover: 
 
-
-
-
+![Front Cover 1](https://user-images.githubusercontent.com/73245381/110226727-e2aae200-7ef1-11eb-817d-d63c2e384008.png)
 
 · Back Cover:
+
+![Back Cover 1](https://user-images.githubusercontent.com/73245381/110226723-dfaff180-7ef1-11eb-8873-b01adcaf7128.png)
 
 For the NES, in the United States we have the following ones:
 
 · Front Cover: 
 
-
-
-
+![Front-Cover-2](https://user-images.githubusercontent.com/73245381/110226719-dc1c6a80-7ef1-11eb-8e87-d3e3e494deb9.png)
 
 · Back Cover:
 
-
-
+![Back-Cover-2](https://user-images.githubusercontent.com/73245381/110226725-e0e11e80-7ef1-11eb-9f45-2382ae4c104a.png)
 
 · Media: 
 
+![Media 1](https://user-images.githubusercontent.com/73245381/110226721-dde62e00-7ef1-11eb-9b96-bb3e819b6a4e.png)
 
 For the NES, in Japan we have the following one:
 
-
 · Media: 
+
+![Media 2](https://user-images.githubusercontent.com/73245381/110226722-df175b00-7ef1-11eb-9736-b9840e8c6ba7.png)
 
 Of course there were some other consoles that commercialized the game, but this 3 examples were the ones with the most differences in the front and back covers, and also in the media. 
 
@@ -107,10 +106,6 @@ Poster 2:
 ![poster 2](https://user-images.githubusercontent.com/73245381/110226473-f2292b80-7eef-11eb-8f9d-65c0cc45f6d5.png)
 
 What we can conclude from here is that all these drawings tried to follow a similar typology, but with differences between them and their styles.
-
-Starting by the front page, we can see an image like the cover of the game, and in the next page, a space drawing with some asteroids.
-
-analysis of the game art mood (humoristic, sci-fi, …) along with concept art.
 
 # Sprites
 
