@@ -43,7 +43,7 @@
 
 All the FX of 1943 game:
 
-- (FX)[https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00000.wav]
+- (FX)[https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00000.ogg]
 - (FX)[https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00002.wav]
 - (FX)[https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00003.wav]
 - (FX)[https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00004.wav]
