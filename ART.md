@@ -12,9 +12,9 @@
 
 · Sequences
 
-· Principal Character, Enemies and Implementations 
+·  Principal / Enemies Characters and Implementations 
 
-· UI 
+· UI (User Interface)
 
 · Stages 
 	
@@ -109,6 +109,8 @@ What we can conclude from here is that all these drawings tried to follow a simi
 
 # Sprites
 
+Our Spritesheets are separated by Sequences, Principal / Enemies Characters and Implementations,  UI(User Interface) and the Stages.
+ 
 All sprite sheets as png with transparency: characters, items explosions, etc. This should include all animations and be ordered correctly.
 
 # Level art
