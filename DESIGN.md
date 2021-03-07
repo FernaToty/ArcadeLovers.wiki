@@ -160,9 +160,12 @@ The players pilot a P-38 Lightning. Controls are quite simple because it's playe
 
 ![](https://www.vintagearcade.net/wp-content/uploads/2015/02/1943-battle-of-midway-cabinet.jpg)
 
+## Sections Index
+
 1. [Home](https://github.com/FernaToty/ArcadeLovers/wiki)
 2. [Game Analysis](https://github.com/FernaToty/ArcadeLovers/wiki/General-Analysis)
 3. [Design](https://github.com/FernaToty/ArcadeLovers/wiki/Design)
 4. [UI](https://github.com/FernaToty/ArcadeLovers/wiki/UI)
 5. [Audio](https://github.com/FernaToty/ArcadeLovers/wiki/Audio)
 6. [Art](https://github.com/FernaToty/ArcadeLovers/wiki/Art)
+7. [External links](https://github.com/FernaToty/ArcadeLovers/wiki/External-links)
