@@ -43,12 +43,15 @@
 
 All the FX of the first level of 1943 game:
 
-- [Enemy Dead](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00002.wav)
+
+- [Shoot](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/Shoot.wav)
+- [Upgrade](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00006.wav)
 - [Fire Burst](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00003.wav)
+- [Enemy Dead](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00002.wav)
 - [Boss Dead](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00004.wav)
 - [Enemy Fire](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00005.wav)
-- [Upgrade](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/P1943_00006.wav)
-- [Shoot](https://github.com/FernaToty/ArcadeLovers/blob/main/wiki%20resources/audio/1943%20Sound%20FX/Shoot.wav)
+
+
 
 
 More 1943 FX:
