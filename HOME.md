@@ -26,14 +26,9 @@ _Fernando Almendro Martí(Team leader)_:
  * Code
  * GitHub: [FernaToty](http://github.com/FernaToty)
 
-_Damià Fillat Fernández_:
-
- * Art
- * Code
- * GitHub: [Damii8zz](https://github.com/Damii8zz)
-
 _Gerard Martínez Garcia_:
 
+ * ART
  * Q&A
  * Code
  * GitHub: [GerardMartinez02](https://github.com/GerardMartinez02)
